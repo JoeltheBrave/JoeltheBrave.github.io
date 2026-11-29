@@ -1,46 +1,5 @@
 [
   {
-    "id": "GeXr0k",
-    "headline": "Saturday Night Live with The Sundogs",
-    "title": "Saturday Night Live with The Sundogs",
-    "startDate": "2026-11-28",
-    "endDate": "2026-11-28",
-    "startTimeString": "8:30pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "The Sundogs at The Haig",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/07c1bbeb-1a32-4bac-b9bc-e232aa3b80f3.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "The Sundogs"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "metal"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-sundogs/7539590",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-24T14:08:40+00:00",
-    "created": "2026-09-27T09:26:31+00:00"
-  },
-  {
     "id": "9enXWo",
     "headline": "Sunday Sessions with The Troubadours",
     "title": "Sunday Sessions with The Troubadours",
