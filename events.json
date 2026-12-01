@@ -1,47 +1,5 @@
 [
   {
-    "id": "d58ygv",
-    "headline": "Monday Jam Session with James Oliver Band",
-    "title": "Monday Jam Session with James Oliver Band",
-    "startDate": "2026-11-30",
-    "endDate": "2026-11-30",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Monday Jam Session with James Oliver at The Earl Haig Club Bar\nEvery Monday | Free...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/64c082cb-9411-418d-a748-656d89bfce35.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "d5Xy2",
-        "name": "James Oliver Band"
-      }
-    ],
-    "genre": [
-      "music",
-      "blues",
-      "2010s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-jam-session-with-james-oliver-band/7532650",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-10-26T18:31:56+00:00",
-    "created": "2026-09-10T14:01:01+00:00"
-  },
-  {
     "id": "Lz6Az0",
     "headline": "Motown Christmas Disco",
     "title": "Motown Christmas Disco",
