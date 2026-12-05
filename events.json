@@ -1,49 +1,5 @@
 [
   {
-    "id": "Lz6Az0",
-    "headline": "Motown Christmas Disco",
-    "title": "Motown Christmas Disco",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "startTimeString": "7:00pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": true,
-    "isFree": false,
-    "ticketsAvailable": false,
-    "price": null,
-    "description": "This event is sold out - Join the waiting list here --&gt; https://forms.gle/vMMvsUkFD5PchEyX7\nTheBigNiteOut presents The...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/06965708-aaba-4523-a258-46f7b88a04ea.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "genre": [
-      "music",
-      "pop",
-      "reggae",
-      "disco",
-      "easy",
-      "1950s",
-      "1960s",
-      "1970s",
-      "1980s",
-      "xmas",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/motown-christmas-disco/7467196",
-    "fansOnEnts24": 1,
-    "lastUpdate": "2026-09-15T12:25:37+01:00",
-    "created": "2026-04-01T16:40:42+00:00"
-  },
-  {
     "id": "GeXbBB",
     "headline": "Saturday Night Live",
     "title": "Saturday Night Live",
