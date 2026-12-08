@@ -1,44 +1,5 @@
 [
   {
-    "id": "7196Yk",
-    "headline": "Monday Jam Session with The S'punkles",
-    "title": "Monday Jam Session with The S'punkles",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Every Monday | Free Entry\nThe Earl Haig Club, Whitchurch, Cardiff\nwww.earlhaigclub.com\nAddress:\nThe Earl Haig Club\n22–23 Penlline Road\nCardiff\nCF14...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/22352a68-82ed-4fa2-bcc7-3590f9bd8d51.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "The S'punkles"
-      }
-    ],
-    "genre": [
-      "music"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-jam-session-with-the-spunkles/7551742",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-18T16:38:41+00:00",
-    "created": "2026-10-21T13:26:12+00:00"
-  },
-  {
     "id": "gZG758",
     "headline": "The Fugitives live at Rockers Reunion at The Earl Haig Club.",
     "title": "The Fugitives live at Rockers Reunion at The Earl Haig Club.",
