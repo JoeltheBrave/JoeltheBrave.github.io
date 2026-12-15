@@ -1,47 +1,5 @@
 [
   {
-    "id": "Px82jx",
-    "headline": "Monday Jam Session with James Oliver Band",
-    "title": "Monday Jam Session with James Oliver Band",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Every Monday | Free Entry\nThe Earl Haig Club, Whitchurch, Cardiff\nwww.earlhaigclub.com\nAddress:\nThe Earl Haig Club\n22–23 Penlline Road\nCardiff\nCF14...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/d475ee10-9e5d-4e9a-b078-366bf5660263.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "d5Xy2",
-        "name": "James Oliver Band"
-      }
-    ],
-    "genre": [
-      "music",
-      "blues",
-      "2010s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-jam-session-with-james-oliver-band/7551766",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-10-26T18:32:35+00:00",
-    "created": "2026-10-21T13:32:18+00:00"
-  },
-  {
     "id": "Rjw059",
     "headline": "Strictly Acoustic with Andy Johnson",
     "title": "Strictly Acoustic with Andy Johnson",
@@ -1006,6 +964,47 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-10-25T00:01:04+01:00",
     "created": "2026-10-19T19:12:47+00:00"
+  },
+  {
+    "id": "bDAqQ2",
+    "headline": "Saturday Night Live with the Rattlesnake Band",
+    "title": "Saturday Night Live with the Rattlesnake Band",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "startTimeString": "8:30pm",
+    "endTimeString": "10:30pm",
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rattlesnake are a four-piece classic rock and blues covers band from South Wales. Their set...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/b27b5321-c308-4afb-aa09-fac2660854fc.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "2ZqYv",
+        "name": "Rattlesnake"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-rattlesnake-band/7577432",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-14T13:44:37+00:00",
+    "created": "2026-12-14T09:19:46+00:00"
   },
   {
     "id": "KYGdNv",
@@ -2263,6 +2262,47 @@
     "created": "2026-04-15T06:25:02+00:00"
   },
   {
+    "id": "WQkOR4",
+    "headline": "Rattlesnake Live",
+    "title": "Rattlesnake Live",
+    "startDate": "2027-05-15",
+    "endDate": "2027-05-15",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rattlesnake are a four-piece classic rock and blues covers band from South Wales. Their set...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/b27b5321-c308-4afb-aa09-fac2660854fc.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "2ZqYv",
+        "name": "Rattlesnake"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/rattlesnake-live/7577436",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-14T13:44:47+00:00",
+    "created": "2026-12-14T09:20:19+00:00"
+  },
+  {
     "id": "DzpEAp",
     "headline": "Tom Jones & Neil Diamond Tribute Night",
     "title": "Tom Jones & Neil Diamond Tribute Night",
@@ -2923,6 +2963,47 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-03T10:07:40+00:00",
     "created": "2026-12-03T10:07:29+00:00"
+  },
+  {
+    "id": "xd1g4e",
+    "headline": "Saturday Night Live with The Rattlesnake Band",
+    "title": "Saturday Night Live with The Rattlesnake Band",
+    "startDate": "2027-11-13",
+    "endDate": "2027-11-13",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rattlesnake are a four-piece classic rock and blues covers band from South Wales. Their set...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/b27b5321-c308-4afb-aa09-fac2660854fc.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "2ZqYv",
+        "name": "Rattlesnake"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-rattlesnake-band/7577441",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-14T13:44:55+00:00",
+    "created": "2026-12-14T09:20:45+00:00"
   },
   {
     "id": "0d69lx",
