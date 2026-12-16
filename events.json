@@ -1,45 +1,5 @@
 [
   {
-    "id": "Rjw059",
-    "headline": "Strictly Acoustic with Andy Johnson",
-    "title": "Strictly Acoustic with Andy Johnson",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "startTimeString": "7:15pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Strictly Acoustic with Andy Johnson at The Earl Haig Club Bar\nJoin us for another edition...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/6d11e7e9-7e14-4d94-928d-cca2f5b3e6b7.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "Andy Johnson"
-      }
-    ],
-    "genre": [
-      "music",
-      "acoustic"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/strictly-acoustic-with-andy-johnson/7523068",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-08-18T14:46:42+01:00",
-    "created": "2026-08-18T13:46:31+00:00"
-  },
-  {
     "id": "Lz69k8",
     "headline": "The Specials Ltd",
     "title": null,
@@ -2538,6 +2498,49 @@
     "created": "2026-10-26T18:52:28+00:00"
   },
   {
+    "id": "719pDz",
+    "headline": "The S'punkles live at The Earl Haig Club",
+    "title": "The S'punkles live at The Earl Haig Club",
+    "startDate": "2027-08-21",
+    "endDate": "2027-08-21",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The S'punkles play the Earl Haig Club in Whitchurch, Cardiff on Saturday, 21 August 2027...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/352396fe-ec17-4f03-ac73-8eb3d2b2d925.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The S'punkles"
+      }
+    ],
+    "genre": [
+      "music",
+      "punk",
+      "covers",
+      "1970s",
+      "1980s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club/7578886",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-15T23:49:37+00:00",
+    "created": "2026-12-15T18:24:51+00:00"
+  },
+  {
     "id": "e6DZXL",
     "headline": "Reggae Meets Motown Nite",
     "title": "Reggae Meets Motown Nite",
@@ -3131,6 +3134,49 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-03T10:09:14+00:00",
     "created": "2026-12-03T10:09:04+00:00"
+  },
+  {
+    "id": "m5LKZv",
+    "headline": "The S'punkles live at The Earl Haig Club Bar",
+    "title": "The S'punkles live at The Earl Haig Club Bar",
+    "startDate": "2027-12-18",
+    "endDate": "2027-12-18",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The S'punkles play the bar at the Earl Haig Club in Whitchurch, Cardiff on Saturday,...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/4bde077f-a200-4ccf-a006-575f63bd60c5.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The S'punkles"
+      }
+    ],
+    "genre": [
+      "music",
+      "punk",
+      "covers",
+      "1970s",
+      "1980s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club-bar/7578888",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-15T23:49:51+00:00",
+    "created": "2026-12-15T18:27:11+00:00"
   },
   {
     "id": "e6DZ2d",
