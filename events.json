@@ -2515,7 +2515,7 @@
     "price": null,
     "description": "The S'punkles play the Earl Haig Club in Whitchurch, Cardiff on Saturday, 21 August 2027...",
     "image": {
-      "url": "https://ents24.imgix.net/image/upload/352396fe-ec17-4f03-ac73-8eb3d2b2d925.jpg?auto=format&w=150&h=112",
+      "url": "https://ents24.imgix.net/image/upload/5459fa6a-dcd3-481e-aa92-9be4c063c4a7.jpg?auto=format&w=150&h=112",
       "width": 150,
       "height": 112,
       "metadata": {
@@ -2525,6 +2525,7 @@
     },
     "artists": [
       {
+        "id": "OvEe9",
         "name": "The S'punkles"
       }
     ],
@@ -2537,7 +2538,7 @@
     ],
     "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club/7578886",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-15T23:49:37+00:00",
+    "lastUpdate": "2026-12-16T09:15:11+00:00",
     "created": "2026-12-15T18:24:51+00:00"
   },
   {
@@ -3153,7 +3154,7 @@
     "price": null,
     "description": "The S'punkles play the bar at the Earl Haig Club in Whitchurch, Cardiff on Saturday,...",
     "image": {
-      "url": "https://ents24.imgix.net/image/upload/4bde077f-a200-4ccf-a006-575f63bd60c5.jpg?auto=format&w=150&h=112",
+      "url": "https://ents24.imgix.net/image/upload/a8838126-8b22-4d4d-b60e-1d6cc7f0ed23.jpg?auto=format&w=150&h=112",
       "width": 150,
       "height": 112,
       "metadata": {
@@ -3163,6 +3164,7 @@
     },
     "artists": [
       {
+        "id": "OvEe9",
         "name": "The S'punkles"
       }
     ],
@@ -3175,7 +3177,7 @@
     ],
     "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club-bar/7578888",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-15T23:49:51+00:00",
+    "lastUpdate": "2026-12-16T09:15:25+00:00",
     "created": "2026-12-15T18:27:11+00:00"
   },
   {
