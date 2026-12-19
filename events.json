@@ -1,49 +1,5 @@
 [
   {
-    "id": "Lz69k8",
-    "headline": "The Specials Ltd",
-    "title": null,
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/344/072/7ef717d91ef0009dff921fde5aabf16e8e9734ff.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "10dZz",
-        "name": "The Specials Ltd"
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "ska",
-      "tribute",
-      "1980s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-specials-ltd/7492796",
-    "fansOnEnts24": 2,
-    "lastUpdate": "2026-11-06T07:51:30+00:00",
-    "created": "2026-06-02T05:54:36+00:00"
-  },
-  {
     "id": "gZGjB8",
     "headline": "The Specials Ltd",
     "title": null,
@@ -244,6 +200,42 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-10-21T14:33:23+01:00",
     "created": "2026-10-21T13:28:06+00:00"
+  },
+  {
+    "id": "qBzAnN",
+    "headline": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
+    "title": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-22",
+    "startTimeString": "8:00pm",
+    "endTimeString": "10:45pm",
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nLive in the Front Bar – The Earl Haig Club\nTwo...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/b0e7728c-3bcc-4525-951f-604225d2cd50.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music",
+      "acoustic",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-session/7580897",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-18T16:39:17+00:00",
+    "created": "2026-12-18T16:39:06+00:00"
   },
   {
     "id": "719ng1",
@@ -1948,6 +1940,131 @@
     "created": "2026-11-24T14:23:25+00:00"
   },
   {
+    "id": "jmODxB",
+    "headline": "Are You Experienced?",
+    "title": null,
+    "startDate": "2027-03-26",
+    "endDate": "2027-03-26",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": null,
+    "image": {
+      "url": "https://ents24.imgix.net/image/000/136/039/8bf25fdd3cff1e24de9247bc5a960218d3515aba.jpg?auto=format&fp-x=0.422&fp-y=0.227&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "WPv",
+        "name": "Are You Experienced?"
+      }
+    ],
+    "tickets": [
+      {
+        "dateTime": "2027-03-26T20:30:00+00:00",
+        "supplier": "Ents24",
+        "price": "£20.25",
+        "totalPrice": "£20.25",
+        "inclBookingFee": false,
+        "isOnSale": true,
+        "isAvailable": true,
+        "isPresaleTicket": false,
+        "isResaleTicket": false,
+        "onSaleFrom": "2026-12-18T00:00:00+00:00",
+        "onSaleUntil": "2027-03-27T00:00:00+00:00",
+        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvYXJlLXlvdS1leHBlcmllbmNlZC0vdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM3ODA2OTY_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/Mzc4MDY5Ng/ticketid/8228051/checksum/eafc841cd1b10e7897fe68aef66a0f46/track/true",
+        "email": null,
+        "telephone": null
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues",
+      "tribute",
+      "1960s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/are-you-experienced/7580481",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-18T17:49:11+00:00",
+    "created": "2026-12-18T08:39:26+00:00"
+  },
+  {
+    "id": "ke17xZ",
+    "headline": "The World's Premier Bon Jovi Tribute: Bon Giovi",
+    "title": null,
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": null,
+    "image": {
+      "url": "https://ents24.imgix.net/image/000/282/809/a71db2cf1b8d340f6ec5971ece621fefbde146d3.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "A9W",
+        "name": "The World's Premier Bon Jovi Tribute: Bon Giovi"
+      }
+    ],
+    "tickets": [
+      {
+        "dateTime": "2027-04-03T20:30:00+01:00",
+        "supplier": "Ents24",
+        "price": "£23.75",
+        "totalPrice": "£23.75",
+        "inclBookingFee": false,
+        "isOnSale": true,
+        "isAvailable": true,
+        "isPresaleTicket": false,
+        "isResaleTicket": false,
+        "onSaleFrom": "2026-12-18T00:00:00+00:00",
+        "onSaleUntil": "2027-04-04T00:00:00+01:00",
+        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvYm9uLWdpb3ZpL3RoZS1lYXJsLWhhaWctbWVtb3JpYWwtY2x1Yi8zNzgxMzU1P2FmZj1lbnRzMjQ/supplier/Ents24/suppliedid/Mzc4MTM1NQ/ticketid/8228052/checksum/cd7f074b4e34c26827abc55fb4fcf3c8/track/true",
+        "email": null,
+        "telephone": null
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "tribute",
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-worlds-premier-bon-jovi-tribute-bon-giovi/7580482",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-18T17:37:02+00:00",
+    "created": "2026-12-18T08:39:26+00:00"
+  },
+  {
     "id": "K9lenk",
     "headline": "Focus",
     "title": null,
@@ -2261,6 +2378,66 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-14T13:44:47+00:00",
     "created": "2026-12-14T09:20:19+00:00"
+  },
+  {
+    "id": "Oqxw9j",
+    "headline": "Whitesnake UK - The Tribute",
+    "title": null,
+    "startDate": "2027-05-22",
+    "endDate": "2027-05-22",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": null,
+    "image": {
+      "url": "https://ents24.imgix.net/image/000/284/085/3e14937dd85f93475dee1320740682ff359bd335.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "NQZg",
+        "name": "Whitesnake UK - The Tribute"
+      }
+    ],
+    "tickets": [
+      {
+        "dateTime": "2027-05-22T20:30:00+01:00",
+        "supplier": "Ents24",
+        "price": "£22.75",
+        "totalPrice": "£22.75",
+        "inclBookingFee": false,
+        "isOnSale": true,
+        "isAvailable": true,
+        "isPresaleTicket": false,
+        "isResaleTicket": false,
+        "onSaleFrom": "2026-12-18T00:00:00+00:00",
+        "onSaleUntil": "2027-05-23T00:00:00+01:00",
+        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvd2hpdGVzbmFrZS11ay90aGUtZWFybC1oYWlnLW1lbW9yaWFsLWNsdWIvMzc4MTk2Nz9hZmY9ZW50czI0/supplier/Ents24/suppliedid/Mzc4MTk2Nw/ticketid/8228053/checksum/8716fef08a5da6ed13db448ec7474332/track/true",
+        "email": null,
+        "telephone": null
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "tribute"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/whitesnake-uk-the-tribute/7580483",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-18T17:12:12+00:00",
+    "created": "2026-12-18T08:39:26+00:00"
   },
   {
     "id": "DzpEAp",
@@ -2967,6 +3144,69 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-03T10:07:40+00:00",
     "created": "2026-12-03T10:07:29+00:00"
+  },
+  {
+    "id": "pBYqm0",
+    "headline": "The Sensational Alex Harvey Experience",
+    "title": null,
+    "startDate": "2027-11-06",
+    "endDate": "2027-11-06",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": null,
+    "image": {
+      "url": "https://ents24.imgix.net/image/000/252/320/810ca379ef2627668fa6a32c49563423f3300c45.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": "NHC Music Photography",
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "4y9nj",
+        "name": "The Sensational Alex Harvey Experience"
+      }
+    ],
+    "tickets": [
+      {
+        "dateTime": "2027-11-06T20:30:00+00:00",
+        "supplier": "Ents24",
+        "price": "£20.25",
+        "totalPrice": "£20.25",
+        "inclBookingFee": false,
+        "isOnSale": true,
+        "isAvailable": true,
+        "isPresaleTicket": false,
+        "isResaleTicket": false,
+        "onSaleFrom": "2026-12-18T00:00:00+00:00",
+        "onSaleUntil": "2027-11-07T00:00:00+00:00",
+        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvdGhlLXNlbnNhdGlvbmFsLWFsZXgtaGFydmV5LWV4cGVyaWVuY2UvdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM3Nzc4NTg_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/Mzc3Nzg1OA/ticketid/8228047/checksum/a0cfc12648ecb93b8d5cd6e1a1ece747/track/true",
+        "email": null,
+        "telephone": null
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues",
+      "covers",
+      "tribute",
+      "1970s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-sensational-alex-harvey-experience/7580478",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-18T15:12:44+00:00",
+    "created": "2026-12-18T08:39:26+00:00"
   },
   {
     "id": "xd1g4e",
