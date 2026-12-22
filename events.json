@@ -1,44 +1,5 @@
 [
   {
-    "id": "d58722",
-    "headline": "Monday Jam Session with The Octave Doctors",
-    "title": "Monday Jam Session with The Octave Doctors",
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-21",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Every Monday | Free Entry\nThe Earl Haig Club, Whitchurch, Cardiff\nwww.earlhaigclub.com\nAddress:\nThe Earl Haig Club\n22–23 Penlline Road\nCardiff\nCF14...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/bb843d59-e2f3-404d-ae24-5cee7bf144a0.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "The Octave Doctors"
-      }
-    ],
-    "genre": [
-      "music"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-jam-session-with-the-octave-doctors/7551750",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-10-21T14:33:23+01:00",
-    "created": "2026-10-21T13:28:06+00:00"
-  },
-  {
     "id": "qBzAnN",
     "headline": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
     "title": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
@@ -1508,6 +1469,60 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-24T14:25:52+00:00",
     "created": "2026-11-24T14:25:42+00:00"
+  },
+  {
+    "id": "0dG6Gl",
+    "headline": "80's Disco",
+    "title": "80's Disco",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "startTimeString": "7:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The very popular 80's themed disco night is back in 2027!",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "tickets": [
+      {
+        "dateTime": "2027-02-27T19:30:00+00:00",
+        "supplier": "Miscellaneous",
+        "price": "£11.00",
+        "totalPrice": "£11.00",
+        "inclBookingFee": false,
+        "isOnSale": true,
+        "isAvailable": true,
+        "isPresaleTicket": false,
+        "isResaleTicket": false,
+        "onSaleFrom": "2026-12-21T15:41:27+00:00",
+        "onSaleUntil": "2027-02-27T23:59:59+00:00",
+        "url": "https://www.ents24.com/ticket/buy/url/aHR0cDovL3d3dy50aGViaWduaXRlb3V0LmNvLnVr/supplier/Miscellaneous/suppliedid/MjY3MTkx/ticketid/8229591/checksum/e4c24711e6fbc2d1db0f7a611f537e35/track/true",
+        "email": "info@thebigniteout.co.uk",
+        "telephone": null
+      }
+    ],
+    "genre": [
+      "music",
+      "dj",
+      "1980s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/80s-disco/7581447",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-21T15:41:28+00:00",
+    "created": "2026-12-21T15:40:31+00:00"
   },
   {
     "id": "d58njj",
