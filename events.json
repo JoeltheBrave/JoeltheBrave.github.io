@@ -1,41 +1,5 @@
 [
   {
-    "id": "qBzAnN",
-    "headline": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
-    "title": "DAVE & TONY’S ACOUSTIC BLUES SESSION",
-    "startDate": "2026-12-22",
-    "endDate": "2026-12-22",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nLive in the Front Bar – The Earl Haig Club\nTwo...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/b0e7728c-3bcc-4525-951f-604225d2cd50.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "genre": [
-      "music",
-      "acoustic",
-      "blues"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-session/7580897",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-18T16:39:17+00:00",
-    "created": "2026-12-18T16:39:06+00:00"
-  },
-  {
     "id": "719ng1",
     "headline": "The Fugitives - Cardiff",
     "title": "The Fugitives - Cardiff",
