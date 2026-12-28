@@ -260,6 +260,68 @@
     "created": "2026-11-03T16:53:43+00:00"
   },
   {
+    "id": "d5D87j",
+    "headline": "Friday Night Live with The Fugitives",
+    "title": "Friday Night Live with The Fugitives",
+    "startDate": "2027-05-14",
+    "endDate": "2027-05-14",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "venue": {
+      "id": "6Xmp",
+      "type": "Place",
+      "name": "The Earl Haig Club",
+      "address": {
+        "streetAddress": [
+          "23-25 Penlline Road",
+          "Whitchurch"
+        ],
+        "town": "Cardiff",
+        "postcode": "CF14 2AA",
+        "country": "UK"
+      },
+      "location": {
+        "lat": 51.513935,
+        "lon": -3.221108
+      },
+      "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club"
+    },
+    "description": "The Fugitives have been playing rhythm and blues for over 25 years, and they are...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/54246d07-7ca8-4e27-81c1-06b6fad485b8.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "D92n",
+        "name": "The Fugitives - Cardiff"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-the-fugitives/7582650",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T01:01:03+00:00",
+    "created": "2026-12-28T01:00:52+00:00"
+  },
+  {
     "id": "10bjdA",
     "headline": "The Fugitives - Cardiff",
     "title": "The Fugitives - Cardiff",
