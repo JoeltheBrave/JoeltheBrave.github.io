@@ -1,46 +1,5 @@
 [
   {
-    "id": "BNpQQL",
-    "headline": "The Jug Band Marie Curie Fundraiser, held in memory of Alun Morris.",
-    "title": "The Jug Band Marie Curie Fundraiser, held in memory of Alun Morris.",
-    "startDate": "2026-12-27",
-    "endDate": "2026-12-27",
-    "startTimeString": "6:00pm",
-    "endTimeString": "9:00pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": true,
-    "isFree": false,
-    "ticketsAvailable": false,
-    "price": null,
-    "description": "SOLD OUT \nA special charity concert at The Earl Haig Club.\nThe Almost Legendary Jug Band...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/f53a2aee-bdc7-4a4a-98ab-15f4ac9e7602.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "PnmR",
-        "name": "The Jug Band"
-      }
-    ],
-    "genre": [
-      "music",
-      "folk"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-jug-band-marie-curie-fundraiser-held-in-memory-of-alun-morris/7537812",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-09-26T09:13:05+01:00",
-    "created": "2026-09-22T15:42:04+00:00"
-  },
-  {
     "id": "10bvjA",
     "headline": "Monday Jam Session with The BC 60's",
     "title": "Monday Jam Session with The BC 60's",
@@ -128,6 +87,93 @@
     "fansOnEnts24": 1,
     "lastUpdate": "2026-11-14T17:59:42+00:00",
     "created": "2026-04-01T16:42:59+00:00"
+  },
+  {
+    "id": "YaYQLR",
+    "headline": "Saturday Night Live with Elk Redemption",
+    "title": "Saturday Night Live with Elk Redemption",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-02",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Elk Redemption are a five-piece covers band who play classic rock, blues and Americana. They...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/fbd7117c-7089-4d48-a3f1-4d3d34afad10.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "nKaYX",
+        "name": "Elk Redemption"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "americana",
+      "blues",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-elk-redemption/7582593",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:52:00+00:00",
+    "created": "2026-12-27T23:51:48+00:00"
+  },
+  {
+    "id": "d5D8a2",
+    "headline": "Sunday Sessions with The Red Hot Pokers",
+    "title": "Sunday Sessions with The Red Hot Pokers",
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-03",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Red Hot Pokers play rhythm and blues and rock 'n' roll, with some country,...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/933c442c-f35b-4398-9a1d-6bbfc05b3c22.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "vayx",
+        "name": "The Red Hot Pokers"
+      }
+    ],
+    "genre": [
+      "music",
+      "rocknroll",
+      "blues",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-red-hot-pokers/7582594",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:53:48+00:00",
+    "created": "2026-12-27T23:53:37+00:00"
   },
   {
     "id": "vjA14b",
@@ -330,6 +376,89 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-05-12T14:32:21+01:00",
     "created": "2026-05-12T12:11:02+00:00"
+  },
+  {
+    "id": "8mWnGj",
+    "headline": "Saturday Night Live with Rockin 58",
+    "title": "Saturday Night Live with Rockin 58",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rockin 58 play 50s rock 'n' roll. Bring your dancing shoes.\nLive in the bar at...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/eae9c8dd-6ceb-4bee-9c2e-7c491f7824bd.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Rockin 58"
+      }
+    ],
+    "genre": [
+      "music",
+      "rocknroll",
+      "covers",
+      "1950s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-rockin-58/7582595",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:54:58+00:00",
+    "created": "2026-12-27T23:54:47+00:00"
+  },
+  {
+    "id": "L7z0PD",
+    "headline": "Sunday Sessions with The Mother Truckers",
+    "title": "Sunday Sessions with The Mother Truckers",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-10",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Mother Truckers are a three-piece playing classic rock, blues rock, southern rock and hard...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/bc9be66e-4ae1-4432-8310-f3a4bc9b1cef.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Mother Truckers"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-mother-truckers/7582596",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:56:19+00:00",
+    "created": "2026-12-27T23:56:07+00:00"
   },
   {
     "id": "8mnRLX",
@@ -779,6 +908,47 @@
     "created": "2026-11-17T14:24:56+00:00"
   },
   {
+    "id": "qB5zYn",
+    "headline": "Dave & Tony's Acoustic Blues Night",
+    "title": "Dave & Tony's Acoustic Blues Night",
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-26",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nTHE EARL HAIG CLUB – FRONT BAR\nNo big production. No...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/041a5420-bd9e-4b82-bbd0-1536c240d833.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Dave & Tony"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-night/7582597",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:57:29+00:00",
+    "created": "2026-12-27T23:57:17+00:00"
+  },
+  {
     "id": "WQk9jw",
     "headline": "Big Mac's Wholly Soul Band",
     "title": "Big Mac's Wholly Soul Band",
@@ -1098,6 +1268,173 @@
     "created": "2026-11-24T14:16:50+00:00"
   },
   {
+    "id": "NYLaR8",
+    "headline": "Just Friends Jazz",
+    "title": "Just Friends Jazz",
+    "startDate": "2027-02-02",
+    "endDate": "2027-02-02",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": true,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": false,
+    "price": null,
+    "description": "Front Bar, The Earl Haig Club, Whitchurch, Cardiff\nJoin us for our monthly jazz night as...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/2ba67074-f4d0-43d0-af84-d646a64fc779.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Just Friends Jazz"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/just-friends-jazz/7582598",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:24:09+00:00",
+    "created": "2026-12-27T23:58:27+00:00"
+  },
+  {
+    "id": "A6wZAN",
+    "headline": "Capital City Jazz Orchestra",
+    "title": "Capital City Jazz Orchestra",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-04",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Join the Capital City Jazz Orchestra for a thrilling evening of big band jazz at...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/14f274ac-b7a9-4c7d-bd5c-86450f85e5bd.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "zabXv",
+        "name": "Capital City Jazz Orchestra"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz",
+      "swing",
+      "bigband"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/capital-city-jazz-orchestra/7582599",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-27T23:59:49+00:00",
+    "created": "2026-12-27T23:59:37+00:00"
+  },
+  {
+    "id": "nzKA1X",
+    "headline": "Saturday Night Live with The Wildflowers",
+    "title": "Saturday Night Live with The Wildflowers",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Wildflowers are a South Wales four-piece playing punk, rock and new wave classics. They...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/fb00e1be-20f6-4a63-bff7-f764a90dbb4a.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Wildflowers"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "punk",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-wildflowers/7582760",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T03:14:33+00:00",
+    "created": "2026-12-28T03:14:22+00:00"
+  },
+  {
+    "id": "m5DLe7",
+    "headline": "Sunday Sessions with Mark Pontin Group",
+    "title": "Sunday Sessions with Mark Pontin Group",
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-07",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Mark Pontin is one of the best-regarded guitar players in South Wales. Mark and the...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/71b1d46b-0d55-400f-abc4-aea2ea02514f.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "gZ76g",
+        "name": "Mark Pontin Group"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-mark-pontin-group/7582600",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:00:57+00:00",
+    "created": "2026-12-28T00:00:47+00:00"
+  },
+  {
     "id": "8mn6oG",
     "headline": "Monday Night Jam Session with James Oliver",
     "title": "Monday Night Jam Session with James Oliver",
@@ -1218,6 +1555,90 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-03T16:18:18+00:00",
     "created": "2026-11-03T16:18:06+00:00"
+  },
+  {
+    "id": "e6mD29",
+    "headline": "Saturday Night Live with The Palm Tree Antics",
+    "title": "Saturday Night Live with The Palm Tree Antics",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-13",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Palm Tree Antics play reggae, ska and classic grooves, with songs by Bob Marley,...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/b72a10e7-2eef-4e98-8247-74544a7b4432.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "d5jBj",
+        "name": "Palm Tree Antics"
+      }
+    ],
+    "genre": [
+      "music",
+      "ska",
+      "reggae",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-palm-tree-antics/7582601",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:02:09+00:00",
+    "created": "2026-12-28T00:01:57+00:00"
+  },
+  {
+    "id": "GeoXvR",
+    "headline": "Sunday Sessions with Midnight Riders",
+    "title": "Sunday Sessions with Midnight Riders",
+    "startDate": "2027-02-14",
+    "endDate": "2027-02-14",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Midnight Riders are regulars at our Monday Jam, and this time they have the Concert...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/441efc92-2d9b-47b4-89fb-0611391c78e6.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Midnight Riders"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-midnight-riders/7582602",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:03:17+00:00",
+    "created": "2026-12-28T00:03:07+00:00"
   },
   {
     "id": "A6Zbej",
@@ -1354,6 +1775,88 @@
     "created": "2026-10-09T05:58:23+00:00"
   },
   {
+    "id": "0dG6l9",
+    "headline": "Saturday Night Live with Helter Skelter",
+    "title": "Saturday Night Live with Helter Skelter",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-20",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Helter Skelter are a South Wales four-piece covers band. Their set runs from the 60s...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/72c70460-705a-4a9b-aff7-ab7a201b55c9.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Helter Skelter"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-helter-skelter/7582603",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:04:39+00:00",
+    "created": "2026-12-28T00:04:27+00:00"
+  },
+  {
+    "id": "KY9G5v",
+    "headline": "Sunday Sessions with Moonstorm",
+    "title": "Sunday Sessions with Moonstorm",
+    "startDate": "2027-02-21",
+    "endDate": "2027-02-21",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Moonstorm play classic rock with big vocals, covering Toto, Queen, AC/DC, Heart, Tom Petty, Rainbow...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/ac1178e4-90ca-44a4-b46d-0d83b529b46f.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Moonstorm"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-moonstorm/7582604",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:05:57+00:00",
+    "created": "2026-12-28T00:05:47+00:00"
+  },
+  {
     "id": "NYaqZ1",
     "headline": "Monday Night Jam Session with Midnight Riders.",
     "title": "Monday Night Jam Session with Midnight Riders.",
@@ -1393,6 +1896,135 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-24T14:25:52+00:00",
     "created": "2026-11-24T14:25:42+00:00"
+  },
+  {
+    "id": "YaYQLm",
+    "headline": "Dave & Tony's Acoustic Blues Night",
+    "title": "Dave & Tony's Acoustic Blues Night",
+    "startDate": "2027-02-23",
+    "endDate": "2027-02-23",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nTHE EARL HAIG CLUB – FRONT BAR\nNo big production. No...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/8c0f4e08-8e63-4eef-9499-9dedeb05b3e7.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Dave & Tony"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-night/7582605",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:07:01+00:00",
+    "created": "2026-12-28T00:06:51+00:00"
+  },
+  {
+    "id": "d5D8aj",
+    "headline": "Friday Night Live with Junior Hacksaw",
+    "title": "Friday Night Live with Junior Hacksaw",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Junior Hacksaw are a three-piece blues rock 'n' roll band from South Wales, led by...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/c29a9ca7-a7dd-4acd-ba0d-faf5ddfb282f.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "0EER",
+        "name": "Junior Hacksaw"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "rocknroll",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-junior-hacksaw/7582606",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:08:21+00:00",
+    "created": "2026-12-28T00:08:11+00:00"
+  },
+  {
+    "id": "8mWnGo",
+    "headline": "Saturday Night Live with Fortunate Sons",
+    "title": "Saturday Night Live with Fortunate Sons",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Fortunate Sons play 60s and 70s rock 'n' soul and rhythm 'n' blues, with songs...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/9e9215d7-543d-4d56-935e-c6d9b708b755.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "wBA1P",
+        "name": "Fortunate Sons"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers",
+      "1960s",
+      "1970s",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-fortunate-sons/7582607",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:09:32+00:00",
+    "created": "2026-12-28T00:09:21+00:00"
   },
   {
     "id": "0dG6Gl",
@@ -1447,6 +2079,122 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-21T15:41:28+00:00",
     "created": "2026-12-21T15:40:31+00:00"
+  },
+  {
+    "id": "L7z0n0",
+    "headline": "Sunday Sessions with The String Fellows",
+    "title": "Sunday Sessions with The String Fellows",
+    "startDate": "2027-02-28",
+    "endDate": "2027-02-28",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The String Fellows are a five-piece jazz and blues band, fronted by vocalist Dawn Sandells...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/bd52e646-0e95-4f8e-a10c-53b2794ad8cd.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "d5jav",
+        "name": "The String Fellows"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues",
+      "jazz"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-string-fellows/7582608",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:10:42+00:00",
+    "created": "2026-12-28T00:10:31+00:00"
+  },
+  {
+    "id": "qB5zj5",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-01",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/cc0ae459-d4e0-4a03-9c74-cdfebd985ff3.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582609",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:11:52+00:00",
+    "created": "2026-12-28T00:11:41+00:00"
+  },
+  {
+    "id": "NYLaXY",
+    "headline": "Just Friends Jazz",
+    "title": "Just Friends Jazz",
+    "startDate": "2027-03-02",
+    "endDate": "2027-03-02",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": true,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": false,
+    "price": null,
+    "description": "Front Bar, The Earl Haig Club, Whitchurch, Cardiff\nJoin us for our monthly jazz night as...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/d1e44e27-7b22-4a96-9bca-11061d4de2af.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Just Friends Jazz"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/just-friends-jazz/7582610",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:24:17+00:00",
+    "created": "2026-12-28T00:13:01+00:00"
   },
   {
     "id": "d58njj",
@@ -1507,6 +2255,89 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-08-19T10:23:04+01:00",
     "created": "2026-08-19T06:56:19+00:00"
+  },
+  {
+    "id": "A6wZYx",
+    "headline": "Capital City Jazz Orchestra",
+    "title": "Capital City Jazz Orchestra",
+    "startDate": "2027-03-04",
+    "endDate": "2027-03-04",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Join the Capital City Jazz Orchestra for a thrilling evening of big band jazz at...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/3b66aa91-8512-456d-bb5e-78de98198199.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "zabXv",
+        "name": "Capital City Jazz Orchestra"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz",
+      "swing",
+      "bigband"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/capital-city-jazz-orchestra/7582611",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:14:22+00:00",
+    "created": "2026-12-28T00:14:11+00:00"
+  },
+  {
+    "id": "vjbAOm",
+    "headline": "Friday Night Live with Snatch It Back",
+    "title": "Friday Night Live with Snatch It Back",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-05",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Snatch It Back formed in 1983 and are one of the best-known blues bands in...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/599d8c8c-97dc-4941-8188-6be911e7c1fb.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Snatch It Back"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-snatch-it-back/7582761",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T03:15:43+00:00",
+    "created": "2026-12-28T03:15:32+00:00"
   },
   {
     "id": "ke1EwG",
@@ -1570,6 +2401,93 @@
     "created": "2026-12-03T09:56:49+00:00"
   },
   {
+    "id": "BNvpdO",
+    "headline": "Saturday Night Live with The Flares",
+    "title": "Saturday Night Live with The Flares",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Flares play melodic rock from the 60s and 70s. They are regulars at the...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/5620370d-88f6-4f69-a492-f2e632d4ffe4.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Flares"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers",
+      "1960s",
+      "1970s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-flares/7582612",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:15:32+00:00",
+    "created": "2026-12-28T00:15:21+00:00"
+  },
+  {
+    "id": "9e4nrx",
+    "headline": "Sunday Sessions with The S'punkles",
+    "title": "Sunday Sessions with The S'punkles",
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-07",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The S'punkles play punk and new wave favourites from the late 70s and early 80s.\nSunday...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/94bc3190-7474-4f9e-91c8-23d8cde62552.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "OvEe9",
+        "name": "The S'punkles"
+      }
+    ],
+    "genre": [
+      "music",
+      "punk",
+      "covers",
+      "1970s",
+      "1980s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-spunkles/7582613",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:16:52+00:00",
+    "created": "2026-12-28T00:16:41+00:00"
+  },
+  {
     "id": "qBz7Aa",
     "headline": "Monday Night Jam Session with James Oliver",
     "title": "Monday Night Jam Session with James Oliver",
@@ -1610,6 +2528,205 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-24T14:23:54+00:00",
     "created": "2026-11-24T14:23:35+00:00"
+  },
+  {
+    "id": "y8maYy",
+    "headline": "Rockers Reunion at The Earl Haig Club",
+    "title": "Rockers Reunion at The Earl Haig Club",
+    "startDate": "2027-03-09",
+    "endDate": "2027-03-09",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rockers Reunion at The Earl Haig Club, Cardiff — live music, great company and a...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/4e934185-2ec0-4f20-9d08-1e4e3b7a468d.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music",
+      "rock",
+      "rocknroll"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/rockers-reunion-at-the-earl-haig-club/7582614",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:18:02+00:00",
+    "created": "2026-12-28T00:17:51+00:00"
+  },
+  {
+    "id": "4yQw2x",
+    "headline": "Saturday Night Live with The Leighton Jones Band",
+    "title": "Saturday Night Live with The Leighton Jones Band",
+    "startDate": "2027-03-13",
+    "endDate": "2027-03-13",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Cardiff-born vocalist Leighton Jones appeared on The Voice UK in 2016. The band play a...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/5baa074a-5eb6-4efa-a763-e283a9092138.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "kebvR",
+        "name": "Leighton Jones Band"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-leighton-jones-band/7582615",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:19:12+00:00",
+    "created": "2026-12-28T00:19:01+00:00"
+  },
+  {
+    "id": "nzKAj8",
+    "headline": "Sunday Sessions with The Jedis",
+    "title": "Sunday Sessions with The Jedis",
+    "startDate": "2027-03-14",
+    "endDate": "2027-03-14",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Jedis are regulars at the club, playing a set of classic rock with plenty...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/0587bf8f-99fd-4578-856f-15687161a377.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Jedis"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-jedis/7582616",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:20:32+00:00",
+    "created": "2026-12-28T00:20:21+00:00"
+  },
+  {
+    "id": "vjbAGe",
+    "headline": "Monday Night Jam Session with James Oliver",
+    "title": "Monday Night Jam Session with James Oliver",
+    "startDate": "2027-03-15",
+    "endDate": "2027-03-15",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Tonight's jam is hosted by James Oliver.\nKick-start your week with the Monday Night Open Mic...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/09dec32b-d231-4eb4-9274-6f866374acad.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "d5Xy2",
+        "name": "James Oliver Band"
+      }
+    ],
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session-with-james-oliver/7582617",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:21:52+00:00",
+    "created": "2026-12-28T00:21:41+00:00"
+  },
+  {
+    "id": "X2Xkj4",
+    "headline": "Strictly Acoustic with Andy Johnson",
+    "title": "Strictly Acoustic with Andy Johnson",
+    "startDate": "2027-03-16",
+    "endDate": "2027-03-16",
+    "startTimeString": "7:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Strictly Acoustic with Andy Johnson.\nJoin us for another edition of our ever-popular Strictly Acoustic Open...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/579e46ab-95d3-4675-8624-f72ea815ef23.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Andy Johnson"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/strictly-acoustic-with-andy-johnson/7582618",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:23:02+00:00",
+    "created": "2026-12-28T00:22:51+00:00"
   },
   {
     "id": "zXe11Q",
@@ -1674,6 +2791,128 @@
     "created": "2026-10-27T08:46:39+00:00"
   },
   {
+    "id": "a9kXj5",
+    "headline": "Friday Night Live with Panic Station",
+    "title": "Friday Night Live with Panic Station",
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-19",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Panic Station are a three-piece blues band. They play a mix of standards and their...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/5e73d405-d6f6-4f37-869c-6ba25a766f32.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "eXXE",
+        "name": "Panic Station"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-panic-station/7582619",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:24:13+00:00",
+    "created": "2026-12-28T00:24:01+00:00"
+  },
+  {
+    "id": "22KlXp",
+    "headline": "Saturday Night Live with Late Shift",
+    "title": "Saturday Night Live with Late Shift",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-20",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Late Shift play live at The Earl Haig Club.\nLive in the bar at The Earl...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/ba3e1661-bf0e-4553-b9fc-666e9e857fbe.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Late Shift"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-late-shift/7582620",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:25:23+00:00",
+    "created": "2026-12-28T00:25:11+00:00"
+  },
+  {
+    "id": "llGkj4",
+    "headline": "Sunday Sessions with The Marc Davies Band",
+    "title": "Sunday Sessions with The Marc Davies Band",
+    "startDate": "2027-03-21",
+    "endDate": "2027-03-21",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Marc Davies Band are a three-piece playing electric blues, from slow-burning numbers to full-throttle...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/9425e2c2-e039-4dce-a547-a20da15ee99e.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Marc Davies Band"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-marc-davies-band/7582621",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:26:33+00:00",
+    "created": "2026-12-28T00:26:21+00:00"
+  },
+  {
     "id": "L7086n",
     "headline": "Monday Night Jam Session with James Oliver",
     "title": "Monday Night Jam Session with James Oliver",
@@ -1714,6 +2953,47 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-24T14:23:48+00:00",
     "created": "2026-11-24T14:23:25+00:00"
+  },
+  {
+    "id": "Pxa82R",
+    "headline": "Dave & Tony's Acoustic Blues Night",
+    "title": "Dave & Tony's Acoustic Blues Night",
+    "startDate": "2027-03-23",
+    "endDate": "2027-03-23",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nTHE EARL HAIG CLUB – FRONT BAR\nNo big production. No...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/576e7545-ccef-43f7-b529-6bc79225d8aa.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Dave & Tony"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-night/7582622",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:27:43+00:00",
+    "created": "2026-12-28T00:27:31+00:00"
   },
   {
     "id": "jmODxB",
@@ -1776,6 +3056,168 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-18T17:49:11+00:00",
     "created": "2026-12-18T08:39:26+00:00"
+  },
+  {
+    "id": "6wB95q",
+    "headline": "Saturday Night Live with Bendricks Rock",
+    "title": "Saturday Night Live with Bendricks Rock",
+    "startDate": "2027-03-27",
+    "endDate": "2027-03-27",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Based in Barry, Bendricks Rock play classic rock and indie favourites, from the 60s through...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/2fc791b2-bb7e-4e1c-97d2-d5c973e2377b.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Bendricks Rock"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "indie",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-bendricks-rock/7582623",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:28:53+00:00",
+    "created": "2026-12-28T00:28:41+00:00"
+  },
+  {
+    "id": "RjxwPl",
+    "headline": "Sunday Sessions with Dansette",
+    "title": "Sunday Sessions with Dansette",
+    "startDate": "2027-03-28",
+    "endDate": "2027-03-28",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Dansette are an eight-piece band with a horn section, playing 60s soul from the Stax,...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/0899d3f4-7fe4-4f57-8a52-b8a73d1c64f4.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "Godnr",
+        "name": "Dansette"
+      }
+    ],
+    "genre": [
+      "music",
+      "covers",
+      "1960s",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-dansette/7582624",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:30:13+00:00",
+    "created": "2026-12-28T00:30:01+00:00"
+  },
+  {
+    "id": "rzBAjx",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-03-29",
+    "endDate": "2027-03-29",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/1582aea1-91ae-413a-ab48-f0e8191e4b01.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582625",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:31:21+00:00",
+    "created": "2026-12-28T00:31:11+00:00"
+  },
+  {
+    "id": "ozBYO5",
+    "headline": "Saturday Night Live with The Sandboys",
+    "title": "Saturday Night Live with The Sandboys",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Sandboys are a rock and pop covers band from Port Talbot. Their set includes...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/2f31d698-2635-438a-8881-c1c0a0372f5c.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "y8r78",
+        "name": "The Sandboys"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "indie",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-sandboys/7582626",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:32:31+00:00",
+    "created": "2026-12-28T00:32:21+00:00"
   },
   {
     "id": "ke17xZ",
@@ -1841,6 +3283,168 @@
     "created": "2026-12-18T08:39:26+00:00"
   },
   {
+    "id": "Z2vkj9",
+    "headline": "Sunday Sessions with The Hindenburgs",
+    "title": "Sunday Sessions with The Hindenburgs",
+    "startDate": "2027-04-04",
+    "endDate": "2027-04-04",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "If you like Led Zeppelin, this one's for you. The Hindenburgs play Led Zeppelin classics...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/e88981f9-14ff-44bc-8b4a-2f42062db842.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "The Hindenburgs"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "tribute",
+      "1970s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-hindenburgs/7582627",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:33:41+00:00",
+    "created": "2026-12-28T00:33:31+00:00"
+  },
+  {
+    "id": "10Wbv7",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-04-05",
+    "endDate": "2027-04-05",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/e4c4789a-382b-4847-b308-1c136d0f6da8.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582628",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:34:51+00:00",
+    "created": "2026-12-28T00:34:41+00:00"
+  },
+  {
+    "id": "wBa10e",
+    "headline": "Capital City Jazz Orchestra",
+    "title": "Capital City Jazz Orchestra",
+    "startDate": "2027-04-08",
+    "endDate": "2027-04-08",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Join the Capital City Jazz Orchestra for a thrilling evening of big band jazz at...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/ab94a9ce-ef32-449a-a995-a7905ca8820b.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "zabXv",
+        "name": "Capital City Jazz Orchestra"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz",
+      "swing",
+      "bigband"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/capital-city-jazz-orchestra/7582629",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:36:03+00:00",
+    "created": "2026-12-28T00:35:51+00:00"
+  },
+  {
+    "id": "zXaedg",
+    "headline": "Friday Night Live with The Red Hot Pokers",
+    "title": "Friday Night Live with The Red Hot Pokers",
+    "startDate": "2027-04-09",
+    "endDate": "2027-04-09",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Red Hot Pokers play rhythm and blues and rock 'n' roll, with some country,...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/98c7a523-718d-4991-bc77-ef3ee08f1234.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "vayx",
+        "name": "The Red Hot Pokers"
+      }
+    ],
+    "genre": [
+      "music",
+      "rocknroll",
+      "blues",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-the-red-hot-pokers/7582630",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:37:13+00:00",
+    "created": "2026-12-28T00:37:01+00:00"
+  },
+  {
     "id": "K9lenk",
     "headline": "Focus",
     "title": null,
@@ -1881,6 +3485,162 @@
     "fansOnEnts24": 2,
     "lastUpdate": "2026-05-20T09:02:02+01:00",
     "created": "2026-05-19T06:17:41+00:00"
+  },
+  {
+    "id": "gZ7Gjx",
+    "headline": "Saturday Night Live with Revolver",
+    "title": "Saturday Night Live with Revolver",
+    "startDate": "2027-04-10",
+    "endDate": "2027-04-10",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Revolver are a four-piece rock covers band from the South Wales Valleys, playing hard rock.\nLive...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/7c9871f6-5ac1-4360-a555-730fa22cb9a5.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Revolver"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-revolver/7582631",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:38:11+00:00",
+    "created": "2026-12-28T00:38:01+00:00"
+  },
+  {
+    "id": "bDkAj8",
+    "headline": "Sunday Sessions with Sting in the Tale",
+    "title": "Sunday Sessions with Sting in the Tale",
+    "startDate": "2027-04-11",
+    "endDate": "2027-04-11",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Sting in the Tale play live at The Earl Haig Club.\nSunday Sessions in the Concert...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/f72ff418-ccce-4360-92ff-1107141e1090.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Sting in the Tale"
+      }
+    ],
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-sting-in-the-tale/7582632",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:39:22+00:00",
+    "created": "2026-12-28T00:39:11+00:00"
+  },
+  {
+    "id": "Eg9w5W",
+    "headline": "Monday Night Jam Session with San Jerome",
+    "title": "Monday Night Jam Session with San Jerome",
+    "startDate": "2027-04-12",
+    "endDate": "2027-04-12",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Tonight's jam is hosted by San Jerome.\nKick-start your week with the Monday Night Open Mic...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/743bfd7d-0daf-4e58-95cd-666add51432b.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "erml9",
+        "name": "San Jerome"
+      }
+    ],
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session-with-san-jerome/7582633",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:40:33+00:00",
+    "created": "2026-12-28T00:40:22+00:00"
+  },
+  {
+    "id": "pBgYj0",
+    "headline": "Rockers Reunion at The Earl Haig Club",
+    "title": "Rockers Reunion at The Earl Haig Club",
+    "startDate": "2027-04-13",
+    "endDate": "2027-04-13",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Rockers Reunion at The Earl Haig Club, Cardiff — live music, great company and a...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/7437fc1e-e75d-458f-a747-129de9a6fba8.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music",
+      "rock",
+      "rocknroll"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/rockers-reunion-at-the-earl-haig-club/7582634",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:41:52+00:00",
+    "created": "2026-12-28T00:41:41+00:00"
   },
   {
     "id": "OqxYWw",
@@ -1946,6 +3706,81 @@
     "created": "2026-12-03T09:57:34+00:00"
   },
   {
+    "id": "QAxalm",
+    "headline": "Saturday Night Live at The Earl Haig Club",
+    "title": "Saturday Night Live at The Earl Haig Club",
+    "startDate": "2027-04-17",
+    "endDate": "2027-04-17",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Live music in the bar tonight. The band name is to be confirmed, so keep...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/5cfee00b-90ff-4169-8577-da9569859e4d.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-at-the-earl-haig-club/7582635",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:43:02+00:00",
+    "created": "2026-12-28T00:42:51+00:00"
+  },
+  {
+    "id": "X2Xkd7",
+    "headline": "Sunday Sessions with Outback",
+    "title": "Sunday Sessions with Outback",
+    "startDate": "2027-04-18",
+    "endDate": "2027-04-18",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Outback are a classic rock trio and regulars in the Concert Room, playing rock favourites...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/f696dd88-ccbb-4bad-837b-10c1a157c7f2.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Outback"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-outback/7582762",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T03:16:53+00:00",
+    "created": "2026-12-28T03:16:42+00:00"
+  },
+  {
     "id": "Dw8EWZ",
     "headline": "Focus",
     "title": null,
@@ -2006,6 +3841,438 @@
     "created": "2026-05-19T06:17:41+00:00"
   },
   {
+    "id": "WQgkZZ",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-04-19",
+    "endDate": "2027-04-19",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/1f483b56-22e1-4b12-b29c-59915dba02f6.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582636",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:44:12+00:00",
+    "created": "2026-12-28T00:44:01+00:00"
+  },
+  {
+    "id": "jmYOjB",
+    "headline": "Strictly Acoustic with Andy Johnson",
+    "title": "Strictly Acoustic with Andy Johnson",
+    "startDate": "2027-04-20",
+    "endDate": "2027-04-20",
+    "startTimeString": "7:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Strictly Acoustic with Andy Johnson.\nJoin us for another edition of our ever-popular Strictly Acoustic Open...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/4aa4baab-1904-476f-9ef8-3d6037dbca09.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Andy Johnson"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/strictly-acoustic-with-andy-johnson/7582637",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:45:22+00:00",
+    "created": "2026-12-28T00:45:11+00:00"
+  },
+  {
+    "id": "a9kX4x",
+    "headline": "Saturday Night Live with Phoenix River Band",
+    "title": "Saturday Night Live with Phoenix River Band",
+    "startDate": "2027-04-24",
+    "endDate": "2027-04-24",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Phoenix River Band play live at The Earl Haig Club.\nLive in the bar at The...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/afb7bd7d-b194-4752-b7a4-004de671a001.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Phoenix River Band"
+      }
+    ],
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-phoenix-river-band/7582763",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T03:18:04+00:00",
+    "created": "2026-12-28T03:17:52+00:00"
+  },
+  {
+    "id": "keD1jZ",
+    "headline": "Sunday Sessions with Expecting Company",
+    "title": "Sunday Sessions with Expecting Company",
+    "startDate": "2027-04-25",
+    "endDate": "2027-04-25",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Expecting Company play classic rock, fronted by Richie Galloni of Son of Man and Sassafras.\nSunday...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/2249f81e-3c4d-426a-a0c9-49512a367701.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "q5aPD",
+        "name": "Expecting Company"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-expecting-company/7582638",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:46:32+00:00",
+    "created": "2026-12-28T00:46:22+00:00"
+  },
+  {
+    "id": "Oqdxaj",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-04-26",
+    "endDate": "2027-04-26",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/bb983454-eb1f-49de-b11e-fbe6f8eb46cd.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582639",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:47:32+00:00",
+    "created": "2026-12-28T00:47:21+00:00"
+  },
+  {
+    "id": "DzwpLD",
+    "headline": "Dave & Tony's Acoustic Blues Night",
+    "title": "Dave & Tony's Acoustic Blues Night",
+    "startDate": "2027-04-27",
+    "endDate": "2027-04-27",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "DAVE &amp; TONY’S ACOUSTIC BLUES SESSION\nTHE EARL HAIG CLUB – FRONT BAR\nNo big production. No...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/e649b56d-a67c-43f6-8076-83920d70305f.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "name": "Dave & Tony"
+      }
+    ],
+    "genre": [
+      "music",
+      "acoustic",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dave-and-tonys-acoustic-blues-night/7582640",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:48:52+00:00",
+    "created": "2026-12-28T00:48:41+00:00"
+  },
+  {
+    "id": "xdy1K6",
+    "headline": "Friday Night Live with Blues Central",
+    "title": "Friday Night Live with Blues Central",
+    "startDate": "2027-04-30",
+    "endDate": "2027-04-30",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Blues Central play funky blues, influenced by T-Bone Walker, Willie Dixon, Muddy Waters, Steve Cropper...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/51503998-f06d-42ea-ab5d-dd3f84099c37.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "mmmv",
+        "name": "Blues Central"
+      }
+    ],
+    "genre": [
+      "music",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-blues-central/7582641",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:50:02+00:00",
+    "created": "2026-12-28T00:49:52+00:00"
+  },
+  {
+    "id": "71496X",
+    "headline": "Saturday Night Live with The Semantics",
+    "title": "Saturday Night Live with The Semantics",
+    "startDate": "2027-05-01",
+    "endDate": "2027-05-01",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "The Semantics formed around 1996 as a group of mates who had all played in...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/cd9f15f6-b8f0-44b8-bc17-71641cb6c5c4.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "pglO0",
+        "name": "The Semantics"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "covers"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-semantics/7582642",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:51:12+00:00",
+    "created": "2026-12-28T00:51:02+00:00"
+  },
+  {
+    "id": "5B9OlE",
+    "headline": "Sunday Sessions with Mark Pontin Group",
+    "title": "Sunday Sessions with Mark Pontin Group",
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-02",
+    "startTimeString": "6:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Mark Pontin is one of the best-regarded guitar players in South Wales. Mark and the...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/e4c29f6a-e917-40dd-87ed-94534c0857a9.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "gZ76g",
+        "name": "Mark Pontin Group"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-mark-pontin-group/7582643",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:52:32+00:00",
+    "created": "2026-12-28T00:52:21+00:00"
+  },
+  {
+    "id": "m5DLj7",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-05-03",
+    "endDate": "2027-05-03",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/9f94a186-6741-409f-9096-0083405f3879.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582644",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:53:42+00:00",
+    "created": "2026-12-28T00:53:31+00:00"
+  },
+  {
+    "id": "e6mDj9",
+    "headline": "Capital City Jazz Orchestra",
+    "title": "Capital City Jazz Orchestra",
+    "startDate": "2027-05-06",
+    "endDate": "2027-05-06",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Join the Capital City Jazz Orchestra for a thrilling evening of big band jazz at...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/11365194-37a3-467c-b939-43f2601faf30.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "zabXv",
+        "name": "Capital City Jazz Orchestra"
+      }
+    ],
+    "genre": [
+      "music",
+      "jazz",
+      "swing",
+      "bigband"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/capital-city-jazz-orchestra/7582645",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:54:52+00:00",
+    "created": "2026-12-28T00:54:41+00:00"
+  },
+  {
     "id": "9enj7d",
     "headline": "Friday Night Live with The Fugitives",
     "title": "Friday Night Live with The Fugitives",
@@ -2052,11 +4319,11 @@
     "created": "2026-11-03T16:41:58+00:00"
   },
   {
-    "id": "e6D65B",
-    "headline": "DRESSED TO KILL - The Ultimate Tribute to KISS",
-    "title": null,
-    "startDate": "2027-05-14",
-    "endDate": "2027-05-14",
+    "id": "GeoXAR",
+    "headline": "Saturday Night Live with Scotch Corner",
+    "title": "Saturday Night Live with Scotch Corner",
+    "startDate": "2027-05-08",
+    "endDate": "2027-05-08",
     "startTimeString": "8:30pm",
     "endTimeString": null,
     "hasMoved": false,
@@ -2067,9 +4334,9 @@
     "isFree": false,
     "ticketsAvailable": true,
     "price": null,
-    "description": "This show was rescheduled from 26th June 2026.",
+    "description": "Scotch Corner are a three-piece featuring George Jones of Son of Man, playing blues, rock...",
     "image": {
-      "url": "https://ents24.imgix.net/image/000/409/564/c14a0113d185dc0b022623a78bf54b419f41b669.jpg?auto=format&w=150&h=112",
+      "url": "https://ents24.imgix.net/image/upload/f9ad9aab-12e3-4863-ae12-402de515f646.jpg?auto=format&w=150&h=112",
       "width": 150,
       "height": 112,
       "metadata": {
@@ -2079,1207 +4346,28 @@
     },
     "artists": [
       {
-        "id": "Gly",
-        "name": "DRESSED TO KILL - The Ultimate Tribute to KISS"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-05-14T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£20.25",
-        "totalPrice": "£20.25",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-04-15T00:00:00+01:00",
-        "onSaleUntil": "2027-05-15T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvZHJlc3NlZC10by1raWxsLXdvcmxkcy1ncmVhdGVzdC10cmlidXRlLXRvLWtpc3MvdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM2MjgyNDk_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/MzYyODI0OQ/ticketid/8031134/checksum/9737fa157573de35b3db7b4699d46ecb/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "metal",
-      "tribute",
-      "1970s",
-      "1980s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/dressed-to-kill-the-ultimate-tribute-to-kiss/7501601",
-    "fansOnEnts24": 2,
-    "lastUpdate": "2026-06-22T15:55:25+01:00",
-    "created": "2026-04-15T06:25:02+00:00"
-  },
-  {
-    "id": "WQkOR4",
-    "headline": "Rattlesnake Live",
-    "title": "Rattlesnake Live",
-    "startDate": "2027-05-15",
-    "endDate": "2027-05-15",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Rattlesnake are a four-piece classic rock and blues covers band from South Wales. Their set...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/b27b5321-c308-4afb-aa09-fac2660854fc.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "2ZqYv",
-        "name": "Rattlesnake"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/rattlesnake-live/7577436",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-14T13:44:47+00:00",
-    "created": "2026-12-14T09:20:19+00:00"
-  },
-  {
-    "id": "Oqxw9j",
-    "headline": "Whitesnake UK - The Tribute",
-    "title": null,
-    "startDate": "2027-05-22",
-    "endDate": "2027-05-22",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/284/085/3e14937dd85f93475dee1320740682ff359bd335.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "NQZg",
-        "name": "Whitesnake UK - The Tribute"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-05-22T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£22.75",
-        "totalPrice": "£22.75",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-18T00:00:00+00:00",
-        "onSaleUntil": "2027-05-23T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvd2hpdGVzbmFrZS11ay90aGUtZWFybC1oYWlnLW1lbW9yaWFsLWNsdWIvMzc4MTk2Nz9hZmY9ZW50czI0/supplier/Ents24/suppliedid/Mzc4MTk2Nw/ticketid/8228053/checksum/8716fef08a5da6ed13db448ec7474332/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "tribute"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/whitesnake-uk-the-tribute/7580483",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-18T17:12:12+00:00",
-    "created": "2026-12-18T08:39:26+00:00"
-  },
-  {
-    "id": "DzpEAp",
-    "headline": "Tom Jones & Neil Diamond Tribute Night",
-    "title": "Tom Jones & Neil Diamond Tribute Night",
-    "startDate": "2027-05-29",
-    "endDate": "2027-05-29",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "tickets": [
-      {
-        "dateTime": "2027-05-29T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£16.00",
-        "totalPrice": "£16.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T09:59:08+00:00",
-        "onSaleUntil": "2027-05-29T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzEy/ticketid/8216139/checksum/1a10fe466f18ccb802d14cf2c03f9e7e/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "bigband",
-      "easy",
-      "choral",
-      "covers",
-      "tribute",
-      "1950s",
-      "1960s",
-      "1970s",
-      "1980s",
-      "1990s",
-      "2000s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/tom-jones-and-neil-diamond-tribute-night/7572840",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T09:59:18+00:00",
-    "created": "2026-12-03T09:59:07+00:00"
-  },
-  {
-    "id": "y8madB",
-    "headline": "Sigue Sigue Sputnik Electronic",
-    "title": null,
-    "startDate": "2027-06-12",
-    "endDate": "2027-06-12",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "kepvW",
-        "name": "Sigue Sigue Sputnik Electronic"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-06-12T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£22.75",
-        "totalPrice": "£22.75",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-24T00:00:00+00:00",
-        "onSaleUntil": "2027-06-13T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvc2lndWUtc2lndWUtc3B1dG5pay1lbGVjdHJvbmljL3RoZS1lYXJsLWhhaWctbWVtb3JpYWwtY2x1Yi8zNzk3Nzk1P2FmZj1lbnRzMjQ/supplier/Ents24/suppliedid/Mzc5Nzc5NQ/ticketid/8231437/checksum/5c740fb79137485e721383447c8e61a3/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "metal",
-      "punk",
-      "electronic"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sigue-sigue-sputnik-electronic/7582458",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-24T11:42:37+00:00",
-    "created": "2026-12-24T08:35:32+00:00"
-  },
-  {
-    "id": "xd18Ay",
-    "headline": "I'm Every Whitney starring Kieshia Chun",
-    "title": "I'm Every Whitney starring Kieshia Chun",
-    "startDate": "2027-06-19",
-    "endDate": "2027-06-19",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "71LYY",
-        "name": "I'm Every Whitney starring Kieshia Chun"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-06-19T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£22.00",
-        "totalPrice": "£22.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T09:59:46+00:00",
-        "onSaleUntil": "2027-06-19T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzEz/ticketid/8216140/checksum/e0a8cb6980e8deb2ec8104f5e8e9d5f4/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "tribute",
-      "1980s",
-      "1990s",
-      "2000s",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/im-every-whitney-starring-kieshia-chun/7572841",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T09:59:56+00:00",
-    "created": "2026-12-03T09:59:45+00:00"
-  },
-  {
-    "id": "gZGQEg",
-    "headline": "The Raiders",
-    "title": "The Raiders",
-    "startDate": "2027-06-26",
-    "endDate": "2027-06-26",
-    "startTimeString": "8:30pm",
-    "endTimeString": "10:30pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/672fff01-8fca-4637-89ec-fb2429c502c5.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "ramE4",
-        "name": "The Raiders"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "rocknroll",
-      "blues",
-      "covers",
-      "1970s",
-      "1980s",
-      "1990s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-raiders/7559075",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-07T20:42:51+00:00",
-    "created": "2026-11-07T20:42:41+00:00"
-  },
-  {
-    "id": "a9kXd4",
-    "headline": "Maet Live and The Never Neverland Express",
-    "title": null,
-    "startDate": "2027-07-03",
-    "endDate": "2027-07-03",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/330/480/40ea6b19ec09f2c6e7f375f92020a609cc3416fd.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "749lg",
-        "name": "Maet Live and The Never Neverland Express"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-07-03T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£24.75",
-        "totalPrice": "£24.75",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-24T00:00:00+00:00",
-        "onSaleUntil": "2027-07-04T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvbWFldGxpdmUtYW5kLXRoZS1uZXZlci1uZXZlcmxhbmQtZXhwcmVzcy0vdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM3OTgxNTM_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/Mzc5ODE1Mw/ticketid/8231443/checksum/50c5878c3461bda3870f25b9b857371b/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "covers",
-      "tribute",
-      "1970s",
-      "1980s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/maet-live-and-the-never-neverland-express/7582463",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-24T11:42:37+00:00",
-    "created": "2026-12-24T08:35:32+00:00"
-  },
-  {
-    "id": "RjwvWD",
-    "headline": "Experience The Beatles",
-    "title": null,
-    "startDate": "2027-07-31",
-    "endDate": "2027-07-31",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/772f622a-1df0-416f-978a-cc3edb9787a7.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "nqqja",
-        "name": "Experience The Beatles"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-07-31T00:00:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": null,
-        "totalPrice": null,
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-11-24T22:17:45+00:00",
-        "onSaleUntil": "2027-07-31T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aGViaWduaXRlb3V0LmNvLnVrL3Byb2R1Y3RzL2V4cGVyaWVuY2UtdGhlLWJlYXRsZXMtdHJpYnV0ZS1iYW5kLXNhdHVyZGF5LTMxc3QtanVseS0yMDI3LXRoZS1lYXJsLWhhaWctY2FyZGlmZg/supplier/Miscellaneous/suppliedid/MjY1NjM3/ticketid/8207504/checksum/e6c5ca8d0fc1955c71fd704aa9726133/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "tribute",
-      "1960s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/experience-the-beatles/7553468",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:57:16+00:00",
-    "created": "2026-10-26T18:52:28+00:00"
-  },
-  {
-    "id": "4yQwqr",
-    "headline": "Curved Air",
-    "title": "Farewell Tour",
-    "startDate": "2027-08-19",
-    "endDate": "2027-08-19",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/067/485/0755e8ddfb8bff079c8d6e28bc758d90d31261a6.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "NL0Y4",
-        "name": "Curved Air"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-08-19T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£24.75",
-        "totalPrice": "£24.75",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-24T00:00:00+00:00",
-        "onSaleUntil": "2027-08-20T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvY3VydmVkLWFpci1mYXJld2VsbC10b3VyLTI2LTI3L3RoZS1lYXJsLWhhaWctbWVtb3JpYWwtY2x1Yi8zNzk3ODAwP2FmZj1lbnRzMjQ/supplier/Ents24/suppliedid/Mzc5NzgwMA/ticketid/8231438/checksum/00379fbe835bf217219bfaa1eb4cb8ef/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "1970s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/curved-air/7582459",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-24T11:42:39+00:00",
-    "created": "2026-12-24T08:35:32+00:00"
-  },
-  {
-    "id": "719pDz",
-    "headline": "The S'punkles live at The Earl Haig Club",
-    "title": "The S'punkles live at The Earl Haig Club",
-    "startDate": "2027-08-21",
-    "endDate": "2027-08-21",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "The S'punkles play the Earl Haig Club in Whitchurch, Cardiff on Saturday, 21 August 2027...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/5459fa6a-dcd3-481e-aa92-9be4c063c4a7.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "OvEe9",
-        "name": "The S'punkles"
-      }
-    ],
-    "genre": [
-      "music",
-      "punk",
-      "covers",
-      "1970s",
-      "1980s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club/7578886",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-16T09:15:11+00:00",
-    "created": "2026-12-15T18:24:51+00:00"
-  },
-  {
-    "id": "e6DZXL",
-    "headline": "Reggae Meets Motown Nite",
-    "title": "Reggae Meets Motown Nite",
-    "startDate": "2027-08-28",
-    "endDate": "2027-08-28",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "rXl4",
-        "name": "Richie D"
-      },
-      {
-        "id": "aakP6",
-        "name": "Ruby Kay"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-08-28T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£16.00",
-        "totalPrice": "£16.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:03:37+00:00",
-        "onSaleUntil": "2027-08-28T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzE1/ticketid/8216146/checksum/12a5f7610e87da005b0e492c08e9e4b4/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "reggae",
-      "dj",
-      "disco",
-      "easy",
-      "covers",
-      "tribute",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/reggae-meets-motown-nite/7572845",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:03:51+00:00",
-    "created": "2026-12-03T10:03:36+00:00"
-  },
-  {
-    "id": "wB1OKG",
-    "headline": "The Fugitives - Cardiff",
-    "title": "The Fugitives - Cardiff",
-    "startDate": "2027-09-03",
-    "endDate": "2027-09-03",
-    "startTimeString": "8:30pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "The Fugitives – Live at The Earl Haig Club Bar\nFriday 3rd September 2027 | 8:30pm\nGet...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/5e205c8a-2e87-419d-9149-3044663d2e73.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "D92n",
-        "name": "The Fugitives - Cardiff"
-      }
-    ],
-    "genre": [
-      "music",
-      "rocknroll",
-      "blues",
-      "covers",
-      "1950s",
-      "1960s",
-      "1970s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-fugitives-cardiff/7557273",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-03T17:01:40+00:00",
-    "created": "2026-11-03T17:01:30+00:00"
-  },
-  {
-    "id": "y8aLBv",
-    "headline": "ABBA Tribute Band",
-    "title": "ABBA Tribute Band",
-    "startDate": "2027-09-11",
-    "endDate": "2027-09-11",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Experience the ultimate ABBA tribute night with the award-winning Kiss The Teacher, renowned for their...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/9e08cc2d-57df-4978-8756-6961ccd6acc3.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "nz1oZ",
-        "name": "Kiss The Teacher ABBA Tribute Band"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-09-11T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£20.00",
-        "totalPrice": "£20.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:04:33+00:00",
-        "onSaleUntil": "2027-09-11T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzE2/ticketid/8216157/checksum/e112e87bc2712281a0c6f27ccdce85c6/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "tribute",
-      "1970s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/abba-tribute-band/7572858",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:57:16+00:00",
-    "created": "2026-12-03T10:04:32+00:00"
-  },
-  {
-    "id": "10bgen",
-    "headline": "A Tribute To Amy Winehouse",
-    "title": null,
-    "startDate": "2027-09-17",
-    "endDate": "2027-09-17",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/366/342/98208081e9b12bc01e5f3455f2a246d1576fd21a.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "QAlwj",
-        "name": "A Tribute To Amy Winehouse"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-09-17T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": "£27.25",
-        "totalPrice": "£27.25",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-08T00:00:00+00:00",
-        "onSaleUntil": "2027-09-18T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvYS10cmlidXRlLXRvLWFteS90aGUtZWFybC1oYWlnLW1lbW9yaWFsLWNsdWIvMzc2NjY2NT9hZmY9ZW50czI0/supplier/Ents24/suppliedid/Mzc2NjY2NQ/ticketid/8220175/checksum/91366deb71d87f7eaa50e4e4129a9773/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "blues",
-      "jazz",
-      "tribute",
-      "2000s",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/a-tribute-to-amy-winehouse/7575472",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-08T17:20:44+00:00",
-    "created": "2026-12-08T16:05:44+00:00"
-  },
-  {
-    "id": "zXej5j",
-    "headline": "Class of '79",
-    "title": null,
-    "startDate": "2027-09-24",
-    "endDate": "2027-09-24",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/552/771/dfb0734fbd47e63af8d98a968c7f76d943d67697.jpg?auto=format&fp-x=0.492&fp-y=0.29&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "AxZjz",
-        "name": "Class of '79"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-09-24T20:30:00+01:00",
-        "supplier": "Ents24",
-        "price": null,
-        "totalPrice": null,
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-11-27T00:00:00+00:00",
-        "onSaleUntil": "2027-09-25T00:00:00+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvY2xhc3Mtb2YtNzkvdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM3NjIwMjk_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/Mzc2MjAyOQ/ticketid/8210799/checksum/6db8ebbe099aaf725cdfc25fb17994d5/track/true",
-        "email": null,
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "punk",
-      "2010s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/class-of-79/7569974",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-27T16:20:45+00:00",
-    "created": "2026-11-27T12:12:18+00:00"
-  },
-  {
-    "id": "6w9a7m",
-    "headline": "Forever Elton John & Billy Joel",
-    "title": "Forever Elton John & Billy Joel",
-    "startDate": "2027-09-25",
-    "endDate": "2027-09-25",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/357/241/7ba7ac2a78fd60ddd12093c2f6e19045ac8eb5e6.jpg?auto=format&fp-x=0.068&fp-y=0.139&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "QAlab",
-        "name": "Forever Elton"
-      },
-      {
-        "id": "d5146",
-        "name": "Forever Billy Joel"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-09-25T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£20.00",
-        "totalPrice": "£20.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:06:05+00:00",
-        "onSaleUntil": "2027-09-25T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzE3/ticketid/8216167/checksum/cf49e4f0134345a1bf79b2c3b5c7e022/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "rock",
-      "folk",
-      "tribute",
-      "1970s",
-      "1980s",
-      "1990s",
-      "2000s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/forever-elton-john-and-billy-joel/7572867",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:06:16+00:00",
-    "created": "2026-12-03T10:06:04+00:00"
-  },
-  {
-    "id": "WQk9Kw",
-    "headline": "Spice Girls Tribute & 90's Night!",
-    "title": "Spice Girls Tribute & 90's Night!",
-    "startDate": "2027-10-29",
-    "endDate": "2027-10-29",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "tickets": [
-      {
-        "dateTime": "2027-10-29T19:30:00+01:00",
-        "supplier": "Miscellaneous",
-        "price": "£20.00",
-        "totalPrice": "£20.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:07:30+00:00",
-        "onSaleUntil": "2027-10-29T23:59:59+01:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzE4/ticketid/8216183/checksum/e31d20d5aac48ed7bcd993c923408087/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "pop",
-      "covers",
-      "tribute",
-      "1990s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/spice-girls-tribute-and-90s-night/7572880",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:07:40+00:00",
-    "created": "2026-12-03T10:07:29+00:00"
-  },
-  {
-    "id": "pBYqm0",
-    "headline": "The Sensational Alex Harvey Experience",
-    "title": null,
-    "startDate": "2027-11-06",
-    "endDate": "2027-11-06",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/252/320/810ca379ef2627668fa6a32c49563423f3300c45.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": "NHC Music Photography",
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "4y9nj",
-        "name": "The Sensational Alex Harvey Experience"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-11-06T20:30:00+00:00",
-        "supplier": "Ents24",
-        "price": "£20.25",
-        "totalPrice": "£20.25",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-18T00:00:00+00:00",
-        "onSaleUntil": "2027-11-07T00:00:00+00:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNrZXRzLmVudHMyNC5jb20vZXZlbnQvdGhlLXNlbnNhdGlvbmFsLWFsZXgtaGFydmV5LWV4cGVyaWVuY2UvdGhlLWVhcmwtaGFpZy1tZW1vcmlhbC1jbHViLzM3Nzc4NTg_YWZmPWVudHMyNA/supplier/Ents24/suppliedid/Mzc3Nzg1OA/ticketid/8228047/checksum/a0cfc12648ecb93b8d5cd6e1a1ece747/track/true",
-        "email": null,
-        "telephone": null
+        "id": "GeLvr",
+        "name": "Scotch Corner"
       }
     ],
     "genre": [
       "music",
       "rock",
       "blues",
-      "covers",
-      "tribute",
-      "1970s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-sensational-alex-harvey-experience/7580478",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-18T15:12:44+00:00",
-    "created": "2026-12-18T08:39:26+00:00"
-  },
-  {
-    "id": "xd1g4e",
-    "headline": "Saturday Night Live with The Rattlesnake Band",
-    "title": "Saturday Night Live with The Rattlesnake Band",
-    "startDate": "2027-11-13",
-    "endDate": "2027-11-13",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Rattlesnake are a four-piece classic rock and blues covers band from South Wales. Their set...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/b27b5321-c308-4afb-aa09-fac2660854fc.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "2ZqYv",
-        "name": "Rattlesnake"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-the-rattlesnake-band/7577441",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-14T13:44:55+00:00",
-    "created": "2026-12-14T09:20:45+00:00"
-  },
-  {
-    "id": "0d69lx",
-    "headline": "UB40 Tribute Band",
-    "title": "UB40 Tribute Band",
-    "startDate": "2027-11-20",
-    "endDate": "2027-11-20",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/000/065/871/87cb2935191c73deef328dad7af31fdd966ac1fd.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": "Rats In The Kitchen",
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "mzQj",
-        "name": "Rats In The Kitchen"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-11-20T19:30:00+00:00",
-        "supplier": "Miscellaneous",
-        "price": "£20.00",
-        "totalPrice": "£20.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:08:24+00:00",
-        "onSaleUntil": "2027-11-20T23:59:59+00:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzE5/ticketid/8216193/checksum/23bb3001a82070b3713d23562961a0b4/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "reggae",
-      "tribute",
-      "1980s",
-      "1990s",
       "rnbandsoul"
     ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/ub40-tribute-band/7572891",
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-scotch-corner/7582646",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:08:34+00:00",
-    "created": "2026-12-03T10:08:23+00:00"
+    "lastUpdate": "2026-12-28T00:56:13+00:00",
+    "created": "2026-12-28T00:56:02+00:00"
   },
   {
-    "id": "KYGe5p",
-    "headline": "Queen Tribute Band",
-    "title": "Queen Tribute Band",
-    "startDate": "2027-12-17",
-    "endDate": "2027-12-17",
-    "startTimeString": "7:30pm",
+    "id": "0dG6n9",
+    "headline": "Sunday Sessions with The Mother Truckers",
+    "title": "Sunday Sessions with The Mother Truckers",
+    "startDate": "2027-05-09",
+    "endDate": "2027-05-09",
+    "startTimeString": "6:00pm",
     "endTimeString": null,
     "hasMoved": false,
     "isCancelled": false,
@@ -3289,9 +4377,9 @@
     "isFree": false,
     "ticketsAvailable": true,
     "price": null,
-    "description": null,
+    "description": "The Mother Truckers are a three-piece playing classic rock, blues rock, southern rock and hard...",
     "image": {
-      "url": "https://ents24.imgix.net/image/000/108/338/6fab57f01e2456a64dac11c6b5cd7706e57093be.jpg?auto=format&w=150&h=112",
+      "url": "https://ents24.imgix.net/image/upload/67dfd76c-f474-4199-a1b2-0f8e9e8229e3.jpg?auto=format&w=150&h=112",
       "width": 150,
       "height": 112,
       "metadata": {
@@ -3301,205 +4389,17 @@
     },
     "artists": [
       {
-        "id": "OdZR",
-        "name": "Night At The Opera"
-      }
-    ],
-    "tickets": [
-      {
-        "dateTime": "2027-12-17T19:30:00+00:00",
-        "supplier": "Miscellaneous",
-        "price": "£20.00",
-        "totalPrice": "£20.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:09:05+00:00",
-        "onSaleUntil": "2027-12-17T23:59:59+00:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzIw/ticketid/8216194/checksum/a286eb1ede63809df189a8312363e2e4/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
+        "name": "The Mother Truckers"
       }
     ],
     "genre": [
       "music",
-      "pop",
       "rock",
-      "tribute",
-      "1970s",
-      "1980s"
+      "covers"
     ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/queen-tribute-band/7572892",
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-mother-truckers/7582647",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:09:14+00:00",
-    "created": "2026-12-03T10:09:04+00:00"
-  },
-  {
-    "id": "m5LKZv",
-    "headline": "The S'punkles live at The Earl Haig Club Bar",
-    "title": "The S'punkles live at The Earl Haig Club Bar",
-    "startDate": "2027-12-18",
-    "endDate": "2027-12-18",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "The S'punkles play the bar at the Earl Haig Club in Whitchurch, Cardiff on Saturday,...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8838126-8b22-4d4d-b60e-1d6cc7f0ed23.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "OvEe9",
-        "name": "The S'punkles"
-      }
-    ],
-    "genre": [
-      "music",
-      "punk",
-      "covers",
-      "1970s",
-      "1980s"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-spunkles-live-at-the-earl-haig-club-bar/7578888",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-16T09:15:25+00:00",
-    "created": "2026-12-15T18:27:11+00:00"
-  },
-  {
-    "id": "e6DZ2d",
-    "headline": "The Big Motown'N'Christmas Disco",
-    "title": "The Big Motown'N'Christmas Disco",
-    "startDate": "2027-12-18",
-    "endDate": "2027-12-18",
-    "startTimeString": "7:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "tickets": [
-      {
-        "dateTime": "2027-12-18T19:30:00+00:00",
-        "supplier": "Miscellaneous",
-        "price": "£11.00",
-        "totalPrice": "£11.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:12:39+00:00",
-        "onSaleUntil": "2027-12-18T23:59:59+00:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzIy/ticketid/8216205/checksum/d44225d341f2295286e813751f862a36/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "reggae",
-      "dj",
-      "disco",
-      "easy",
-      "1950s",
-      "1960s",
-      "1970s",
-      "1980s",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-big-motownnchristmas-disco/7572901",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:12:50+00:00",
-    "created": "2026-12-03T10:12:38+00:00"
-  },
-  {
-    "id": "L70GPx",
-    "headline": "The Big Motown'N'Christmas DAYTIME Disco",
-    "title": "The Big Motown'N'Christmas DAYTIME Disco",
-    "startDate": "2027-12-18",
-    "endDate": "2027-12-18",
-    "startTimeString": "1:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": null,
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/a8b4aa9b-cb3c-4b6f-8863-b245390efc2e.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "tickets": [
-      {
-        "dateTime": "2027-12-18T13:30:00+00:00",
-        "supplier": "Miscellaneous",
-        "price": "£9.00",
-        "totalPrice": "£9.00",
-        "inclBookingFee": false,
-        "isOnSale": true,
-        "isAvailable": true,
-        "isPresaleTicket": false,
-        "isResaleTicket": false,
-        "onSaleFrom": "2026-12-03T10:11:22+00:00",
-        "onSaleUntil": "2027-12-18T23:59:59+00:00",
-        "url": "https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93d3cudGhlYmlnbml0ZW91dC5jby51aw/supplier/Miscellaneous/suppliedid/MjY2MzIx/ticketid/8216199/checksum/f46c91159a8718491e546f1856b1568c/track/true",
-        "email": "info@thebigniteout.co.uk",
-        "telephone": null
-      }
-    ],
-    "genre": [
-      "music",
-      "dj",
-      "disco",
-      "easy",
-      "1950s",
-      "1960s",
-      "1970s",
-      "1980s",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-big-motownnchristmas-daytime-disco/7572896",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-03T10:11:33+00:00",
-    "created": "2026-12-03T10:11:21+00:00"
+    "lastUpdate": "2026-12-28T00:57:23+00:00",
+    "created": "2026-12-28T00:57:11+00:00"
   }
 ]
