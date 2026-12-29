@@ -1,44 +1,5 @@
 [
   {
-    "id": "10bvjA",
-    "headline": "Monday Jam Session with The BC 60's",
-    "title": "Monday Jam Session with The BC 60's",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
-    "startTimeString": "8:00pm",
-    "endTimeString": "10:45pm",
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Every Monday | Free Entry\nThe Earl Haig Club, Whitchurch, Cardiff\nwww.earlhaigclub.com\nAddress:\nThe Earl Haig Club\n22–23 Penlline Road\nCardiff\nCF14...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/d816cbf4-33e9-4599-ba29-a5e0a7b54f26.png?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "The BC 60's"
-      }
-    ],
-    "genre": [
-      "music"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-jam-session-with-the-bc-60s/7551772",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-10-21T14:35:15+01:00",
-    "created": "2026-10-21T13:35:04+00:00"
-  },
-  {
     "id": "NLZ9LY",
     "headline": "The Soul Miners",
     "title": "New Years Eve with The Soul Miners",
@@ -1477,6 +1438,46 @@
     "created": "2026-11-24T14:21:18+00:00"
   },
   {
+    "id": "71495G",
+    "headline": "Monday Night Jam Session with James Oliver",
+    "title": "Monday Night Jam Session with James Oliver",
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-08",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Tonight's jam is hosted by James Oliver.\nKick-start your week with the Monday Night Open Mic...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/8530970e-9111-4ed8-a616-dae059c5cd64.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "d5Xy2",
+        "name": "James Oliver Band"
+      }
+    ],
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session-with-james-oliver/7582842",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T15:01:09+00:00",
+    "created": "2026-12-28T15:00:58+00:00"
+  },
+  {
     "id": "9enR1o",
     "headline": "Rockers Reunion at The Earl Haig Club, Cardiff",
     "title": "Rockers Reunion at The Earl Haig Club, Cardiff",
@@ -2489,8 +2490,8 @@
   },
   {
     "id": "qBz7Aa",
-    "headline": "Monday Night Jam Session with James Oliver",
-    "title": "Monday Night Jam Session with James Oliver",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
     "startDate": "2027-03-08",
     "endDate": "2027-03-08",
     "startTimeString": "8:00pm",
@@ -2503,7 +2504,7 @@
     "isFree": false,
     "ticketsAvailable": true,
     "price": null,
-    "description": "Monday Night Jam Session with James Oliver\nKick-start your week with the Monday Night Open Mic...",
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
     "image": {
       "url": "https://ents24.imgix.net/image/upload/d5c59398-96de-4487-a70e-753ac33835a9.png?auto=format&w=150&h=112",
       "width": 150,
@@ -2513,20 +2514,14 @@
         "caption": null
       }
     },
-    "artists": [
-      {
-        "id": "d5Xy2",
-        "name": "James Oliver Band"
-      }
-    ],
     "genre": [
       "music",
       "blues",
       "2010s"
     ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session-with-james-oliver/7567809",
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7567809",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-24T14:23:54+00:00",
+    "lastUpdate": "2026-12-28T14:49:59+00:00",
     "created": "2026-11-24T14:23:35+00:00"
   },
   {
@@ -2953,6 +2948,40 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-11-24T14:23:48+00:00",
     "created": "2026-11-24T14:23:25+00:00"
+  },
+  {
+    "id": "5B9OPL",
+    "headline": "Monday Night Jam Session",
+    "title": "Monday Night Jam Session",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-22",
+    "startTimeString": "8:00pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Kick-start your week with the Monday Night Open Mic / Jam Session — Whitchurch’s longest-running...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/c3e844c3-679a-4ed7-9b06-14cb44f86d2b.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "genre": [
+      "music"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7582843",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T15:02:17+00:00",
+    "created": "2026-12-28T15:02:05+00:00"
   },
   {
     "id": "Pxa82R",
@@ -4283,12 +4312,12 @@
     "hasMoved": false,
     "isCancelled": false,
     "isPostponed": false,
-    "isRescheduled": false,
+    "isRescheduled": true,
     "isSoldOut": false,
     "isFree": false,
-    "ticketsAvailable": true,
+    "ticketsAvailable": false,
     "price": null,
-    "description": "The Fugitives – Live at The Earl Haig Club Bar\nFriday, 7th May, 2027 | 8:30pm\nGet...",
+    "description": "This event has been rescheduled to 14th May 2027.",
     "image": {
       "url": "https://ents24.imgix.net/image/upload/5e205c8a-2e87-419d-9149-3044663d2e73.png?auto=format&w=150&h=112",
       "width": 150,
@@ -4315,7 +4344,7 @@
     ],
     "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/friday-night-live-with-the-fugitives/7557257",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-03T16:42:08+00:00",
+    "lastUpdate": "2026-12-28T14:26:04+00:00",
     "created": "2026-11-03T16:41:58+00:00"
   },
   {
@@ -4360,46 +4389,5 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-28T00:56:13+00:00",
     "created": "2026-12-28T00:56:02+00:00"
-  },
-  {
-    "id": "0dG6n9",
-    "headline": "Sunday Sessions with The Mother Truckers",
-    "title": "Sunday Sessions with The Mother Truckers",
-    "startDate": "2027-05-09",
-    "endDate": "2027-05-09",
-    "startTimeString": "6:00pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "The Mother Truckers are a three-piece playing classic rock, blues rock, southern rock and hard...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/67dfd76c-f474-4199-a1b2-0f8e9e8229e3.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "name": "The Mother Truckers"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "covers"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-the-mother-truckers/7582647",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-28T00:57:23+00:00",
-    "created": "2026-12-28T00:57:11+00:00"
   }
 ]
