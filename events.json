@@ -1643,8 +1643,8 @@
   },
   {
     "id": "A6Zbej",
-    "headline": "Monday Night Jam Session",
-    "title": "Monday Night Jam Session",
+    "headline": "Monday Night Jam Session with FAMILIARZ",
+    "title": "Monday Night Jam Session with FAMILIARZ",
     "startDate": "2027-02-15",
     "endDate": "2027-02-15",
     "startTimeString": "8:00pm",
@@ -1657,7 +1657,7 @@
     "isFree": false,
     "ticketsAvailable": true,
     "price": null,
-    "description": "Monday Night Jam Session\nKick-start your week with the Monday Night Open Mic / Jam Session...",
+    "description": "Tonight's jam is hosted by FAMILIARZ.\nKick-start your week with the Monday Night Open Mic /...",
     "image": {
       "url": "https://ents24.imgix.net/image/upload/779c389c-7231-4267-ac64-620c88eeda91.png?auto=format&w=150&h=112",
       "width": 150,
@@ -1670,9 +1670,9 @@
     "genre": [
       "music"
     ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session/7567811",
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/monday-night-jam-session-with-familiarz/7567811",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-11-24T14:28:29+00:00",
+    "lastUpdate": "2026-12-30T11:18:28+00:00",
     "created": "2026-11-24T14:28:16+00:00"
   },
   {
@@ -3144,7 +3144,7 @@
     "isFree": false,
     "ticketsAvailable": true,
     "price": null,
-    "description": "Dansette are an eight-piece band with a horn section, playing 60s soul from the Stax,...",
+    "description": "Dansette are a seven-piece band with a horn section, playing 60s soul from the Stax,...",
     "image": {
       "url": "https://ents24.imgix.net/image/upload/0899d3f4-7fe4-4f57-8a52-b8a73d1c64f4.jpg?auto=format&w=150&h=112",
       "width": 150,
@@ -3168,7 +3168,7 @@
     ],
     "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/sunday-sessions-with-dansette/7582624",
     "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-28T00:30:13+00:00",
+    "lastUpdate": "2026-12-30T08:30:54+00:00",
     "created": "2026-12-28T00:30:01+00:00"
   },
   {
@@ -3204,6 +3204,52 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-28T00:31:21+00:00",
     "created": "2026-12-28T00:31:11+00:00"
+  },
+  {
+    "id": "a9kXBb",
+    "headline": "The Electric 80s UK",
+    "title": "The Electric 80s UK",
+    "startDate": "2027-04-02",
+    "endDate": "2027-04-02",
+    "startTimeString": "8:15pm",
+    "endTimeString": "11:00pm",
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "From a-ha’s Take On Me to New Order’s Blue Monday, The Electric 80s UK bring...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/475551d8-356f-40c9-8ebd-99570de83247.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "10RNg",
+        "name": "The Electric 80s Band"
+      }
+    ],
+    "genre": [
+      "music",
+      "pop",
+      "electronic",
+      "disco",
+      "covers",
+      "tribute",
+      "1980s"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-electric-80s-uk/7583063",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-31T01:56:49+00:00",
+    "created": "2026-12-31T01:56:38+00:00"
   },
   {
     "id": "ozBYO5",
@@ -4346,48 +4392,5 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-28T14:26:04+00:00",
     "created": "2026-11-03T16:41:58+00:00"
-  },
-  {
-    "id": "GeoXAR",
-    "headline": "Saturday Night Live with Scotch Corner",
-    "title": "Saturday Night Live with Scotch Corner",
-    "startDate": "2027-05-08",
-    "endDate": "2027-05-08",
-    "startTimeString": "8:30pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": false,
-    "isFree": false,
-    "ticketsAvailable": true,
-    "price": null,
-    "description": "Scotch Corner are a three-piece featuring George Jones of Son of Man, playing blues, rock...",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/f9ad9aab-12e3-4863-ae12-402de515f646.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "GeLvr",
-        "name": "Scotch Corner"
-      }
-    ],
-    "genre": [
-      "music",
-      "rock",
-      "blues",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-scotch-corner/7582646",
-    "fansOnEnts24": 0,
-    "lastUpdate": "2026-12-28T00:56:13+00:00",
-    "created": "2026-12-28T00:56:02+00:00"
   }
 ]
