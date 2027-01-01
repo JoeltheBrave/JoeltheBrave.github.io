@@ -1,55 +1,5 @@
 [
   {
-    "id": "NLZ9LY",
-    "headline": "The Soul Miners",
-    "title": "New Years Eve with The Soul Miners",
-    "startDate": "2026-12-31",
-    "endDate": "2026-12-31",
-    "startTimeString": "7:00pm",
-    "endTimeString": null,
-    "hasMoved": false,
-    "isCancelled": false,
-    "isPostponed": false,
-    "isRescheduled": false,
-    "isSoldOut": true,
-    "isFree": false,
-    "ticketsAvailable": false,
-    "price": null,
-    "description": "TheBigNiteOut Presents New Years Eve with The Soul Miners! For tickets go to www.TheBigNiteOut.co.uk",
-    "image": {
-      "url": "https://ents24.imgix.net/image/upload/0add7b1c-5c93-4f9f-809a-95a101933936.jpg?auto=format&w=150&h=112",
-      "width": 150,
-      "height": 112,
-      "metadata": {
-        "copyright": null,
-        "caption": null
-      }
-    },
-    "artists": [
-      {
-        "id": "vBblz",
-        "name": "The Soul Miners"
-      }
-    ],
-    "genre": [
-      "music",
-      "pop",
-      "reggae",
-      "rocknroll",
-      "disco",
-      "bigband",
-      "easy",
-      "covers",
-      "tribute",
-      "nye",
-      "rnbandsoul"
-    ],
-    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/the-soul-miners/7467198",
-    "fansOnEnts24": 1,
-    "lastUpdate": "2026-11-14T17:59:42+00:00",
-    "created": "2026-04-01T16:42:59+00:00"
-  },
-  {
     "id": "YaYQLR",
     "headline": "Saturday Night Live with Elk Redemption",
     "title": "Saturday Night Live with Elk Redemption",
@@ -4392,5 +4342,48 @@
     "fansOnEnts24": 0,
     "lastUpdate": "2026-12-28T14:26:04+00:00",
     "created": "2026-11-03T16:41:58+00:00"
+  },
+  {
+    "id": "GeoXAR",
+    "headline": "Saturday Night Live with Scotch Corner",
+    "title": "Saturday Night Live with Scotch Corner",
+    "startDate": "2027-05-08",
+    "endDate": "2027-05-08",
+    "startTimeString": "8:30pm",
+    "endTimeString": null,
+    "hasMoved": false,
+    "isCancelled": false,
+    "isPostponed": false,
+    "isRescheduled": false,
+    "isSoldOut": false,
+    "isFree": false,
+    "ticketsAvailable": true,
+    "price": null,
+    "description": "Scotch Corner are a three-piece featuring George Jones of Son of Man, playing blues, rock...",
+    "image": {
+      "url": "https://ents24.imgix.net/image/upload/f9ad9aab-12e3-4863-ae12-402de515f646.jpg?auto=format&w=150&h=112",
+      "width": 150,
+      "height": 112,
+      "metadata": {
+        "copyright": null,
+        "caption": null
+      }
+    },
+    "artists": [
+      {
+        "id": "GeLvr",
+        "name": "Scotch Corner"
+      }
+    ],
+    "genre": [
+      "music",
+      "rock",
+      "blues",
+      "rnbandsoul"
+    ],
+    "webLink": "https://www.ents24.com/cardiff-events/the-earl-haig-club/saturday-night-live-with-scotch-corner/7582646",
+    "fansOnEnts24": 0,
+    "lastUpdate": "2026-12-28T00:56:13+00:00",
+    "created": "2026-12-28T00:56:02+00:00"
   }
 ]
