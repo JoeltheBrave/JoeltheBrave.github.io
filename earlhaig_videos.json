@@ -995,6 +995,11 @@
     "publishedAt": "2022-08-19T08:39:40Z"
   },
   {
+    "title": "Bus Pass: Fortunate Son",
+    "url": "https://www.youtube.com/watch?v=SrzR6TR-4B8",
+    "publishedAt": "2022-08-15T17:27:45Z"
+  },
+  {
     "title": "Neil Lockwood: Let The Good Times Roll",
     "url": "https://www.youtube.com/watch?v=6d30CKarohw",
     "publishedAt": "2022-08-11T09:45:27Z"
@@ -1240,9 +1245,19 @@
     "publishedAt": "2022-03-29T16:54:58Z"
   },
   {
-    "title": "Stonehouse: Highway To Hell",
-    "url": "https://www.youtube.com/watch?v=K-oSbCvqVxg",
-    "publishedAt": "2022-03-29T16:55:21Z"
+    "title": "Stonehouse: Funk #49",
+    "url": "https://www.youtube.com/watch?v=3GZdAQ3CFGg",
+    "publishedAt": "2022-03-30T16:59:32Z"
+  },
+  {
+    "title": "Stonehouse: Sympathy For The Devil",
+    "url": "https://www.youtube.com/watch?v=R3kWtqy-xo8",
+    "publishedAt": "2022-03-29T16:55:10Z"
+  },
+  {
+    "title": "Stonehouse: We're An American Band",
+    "url": "https://www.youtube.com/watch?v=jbX4i2n2ZNU",
+    "publishedAt": "2022-03-29T16:54:58Z"
   },
   {
     "title": "Stonehouse: Highway To Hell",
@@ -1265,11 +1280,6 @@
     "publishedAt": "2022-03-28T21:55:38Z"
   },
   {
-    "title": "Albino Frogs: Simply Love Somebody",
-    "url": "https://www.youtube.com/watch?v=kthLQuFeQww",
-    "publishedAt": "2022-03-13T12:40:44Z"
-  },
-  {
     "title": "Freshly Cut Grass: Let Me Roll It",
     "url": "https://www.youtube.com/watch?v=KijHSFQQ-qE",
     "publishedAt": "2022-02-27T10:22:23Z"
@@ -1285,29 +1295,14 @@
     "publishedAt": "2022-02-24T11:49:09Z"
   },
   {
-    "title": "SUN DOGS: Play That Funky Music",
-    "url": "https://www.youtube.com/watch?v=6pR2ooaR0BM",
-    "publishedAt": "2022-02-24T08:38:53Z"
-  },
-  {
     "title": "Expecting Company: Comfortably Numb",
     "url": "https://www.youtube.com/watch?v=_LxmDQgHDyA",
     "publishedAt": "2022-02-21T17:40:53Z"
   },
   {
-    "title": "Don and friends: New Speedway Boogie",
-    "url": "https://www.youtube.com/watch?v=S7k_pBYzodY",
-    "publishedAt": "2022-02-18T17:17:28Z"
-  },
-  {
     "title": "The James Oliver Band: American Cars",
     "url": "https://www.youtube.com/watch?v=VNRW1iXHW0Q",
     "publishedAt": "2022-02-18T14:41:14Z"
-  },
-  {
-    "title": "Pink Purple: Sweet Child In Time",
-    "url": "https://www.youtube.com/watch?v=efrM63BHda4",
-    "publishedAt": "2022-02-15T15:58:10Z"
   },
   {
     "title": "The Marc Davies Band: Messin’ With The Kid",
@@ -1405,11 +1400,6 @@
     "publishedAt": "2022-01-04T18:45:00Z"
   },
   {
-    "title": "Moonstorm: Learning To Fly",
-    "url": "https://www.youtube.com/watch?v=MVktqJjRv38",
-    "publishedAt": "2022-01-01T00:38:25Z"
-  },
-  {
     "title": "The Fugitives: You Don't Love Me",
     "url": "https://www.youtube.com/watch?v=BmihpYBam6I",
     "publishedAt": "2021-12-22T14:24:11Z"
@@ -1485,6 +1475,11 @@
     "publishedAt": "2021-10-25T08:55:33Z"
   },
   {
+    "title": "Kevin Murphy: Playin' In The Dirt",
+    "url": "https://www.youtube.com/watch?v=hs3b8ZlRSjA",
+    "publishedAt": "2021-10-14T10:20:05Z"
+  },
+  {
     "title": "Kevin Murphy: The Stealer",
     "url": "https://www.youtube.com/watch?v=wru10V0dm7s",
     "publishedAt": "2021-10-14T10:20:01Z"
@@ -1493,6 +1488,16 @@
     "title": "The Blues Sisters",
     "url": "https://www.youtube.com/watch?v=POEpiaCJ8SA",
     "publishedAt": "2021-10-11T10:18:39Z"
+  },
+  {
+    "title": "The Blues Sisters: Tequila",
+    "url": "https://www.youtube.com/watch?v=ZO8dvtyzTFs",
+    "publishedAt": "2021-10-11T10:18:11Z"
+  },
+  {
+    "title": "The Blues Sisters: Tequila",
+    "url": "https://www.youtube.com/watch?v=ZO8dvtyzTFs",
+    "publishedAt": "2021-10-11T10:18:11Z"
   },
   {
     "title": "The Red Hot Pokers: Ain't That a Bitch",
@@ -1628,11 +1633,6 @@
     "title": "Miss Jones - Compilation 18 April 2018",
     "url": "https://www.youtube.com/watch?v=cZ47qhk3Mdg",
     "publishedAt": "2018-05-05T18:50:42Z"
-  },
-  {
-    "title": "The Fugitives - Greyhound Bus",
-    "url": "https://www.youtube.com/watch?v=_3rTrOVfHNE",
-    "publishedAt": "2018-03-03T18:07:01Z"
   },
   {
     "title": "Whitchurch Jam #100 Compilation",
@@ -2233,16 +2233,6 @@
     "title": "Micky Gee with The Sneakers - The Old Man Down the Road",
     "url": "https://www.youtube.com/watch?v=-GhuFtQZAeI",
     "publishedAt": "2012-02-22T16:55:22Z"
-  },
-  {
-    "title": "Micky Gee with The Sneakers - Come Together",
-    "url": "https://www.youtube.com/watch?v=w47m5hVZfEA",
-    "publishedAt": "2012-02-22T16:46:22Z"
-  },
-  {
-    "title": "The Sneakers with Micky Gee",
-    "url": "https://www.youtube.com/watch?v=byDsb6oq3Pc",
-    "publishedAt": "2012-02-02T20:24:40Z"
   },
   {
     "title": "Craig Burton at the Heathcock Wednesday Jam Session, Cardiff.",
